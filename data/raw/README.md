@@ -4,6 +4,9 @@ Tệp gốc `hn12_eye.sav` (KNHANES V-3, 2012, phân hệ khám mắt; 7.444 ng�
 
 ## Cách lấy dữ liệu
 
+Cách nhanh: chạy `python scripts/tai_du_lieu.py` từ thư mục gốc repo. Script mở trang tải của KDCA, chờ bạn đăng nhập và tải tệp, rồi tự tìm tệp trong Downloads, giải nén, chép vào đây và kiểm tra (7.444 dòng, đủ biến, mã SHA-256 lưu ở `data/hn12_eye.sav.sha256`). Thêm `--chay` để chạy luôn toàn bộ pipeline. Các bước làm tay:
+
+
 1. Truy cập cổng KNHANES của KDCA (`https://knhanes.kdca.go.kr`, mục dữ liệu thô / 원시자료).
 2. Đăng ký tài khoản, đồng ý điều khoản sử dụng dữ liệu (chỉ dùng cho nghiên cứu/thống kê, không tái định danh, không phân phối lại, trích dẫn nguồn).
 3. Tải dữ liệu năm 2012, chọn tệp khám mắt `hn12_eye` định dạng SPSS (`.sav`).
