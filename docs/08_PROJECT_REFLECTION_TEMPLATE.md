@@ -27,7 +27,7 @@
 
 #### 1. Phân công thực tế (Actual Task Allocation)
 Dự án của **Nhóm 14** được chia thành 3 nhóm đầu việc chuyên môn gắn với từng giai đoạn của pipeline khoa học dữ liệu y sinh, đảm bảo mỗi sản phẩm đầu ra đều có người chịu trách nhiệm chính và người đối chiếu chéo:
-* **Phụ trách Kiến trúc dữ liệu & Tiền xử lý (`data/`, `notebooks/` giai đoạn đầu):** Quản lý kho lưu trữ GitHub (`quockhanh06`), thực hiện kiểm toán 190 biến thô (`kiem_tra_du_lieu_tho.py`), giải mã tệp SPSS tiếng Hàn (`doc_du_lieu.py`, `sua_font_csv.py`), lọc đối tượng trưởng thành $\ge 19$ tuổi (`lam_sach_du_lieu.py`, `chot_du_lieu_moi.py`) và xuất bộ từ điển biến (`tao_codebook.py`).
+* **Phụ trách Kiến trúc dữ liệu & Tiền xử lý (`data/`, `notebooks/` giai đoạn đầu):** Thực hiện kiểm toán 190 biến thô (`kiem_tra_du_lieu_tho.py`), giải mã tệp SPSS tiếng Hàn (`doc_du_lieu.py`, `sua_font_csv.py`), lọc đối tượng trưởng thành $\ge 19$ tuổi (`lam_sach_du_lieu.py`, `chot_du_lieu_moi.py`) và xuất bộ từ điển biến (`tao_codebook.py`).
 * **Phụ trách Phân tích thống kê mẫu phức hợp & Trực quan hóa (`notebooks/` giai đoạn sau, `reports/`):** Cài đặt thuật toán ước lượng tỷ lệ và hồi quy logistic đa biến có trọng số (`phan_tich_co_trong_so.py`), xuất hệ thống 5 bảng thống kê mô tả và 6 biểu đồ độ phân giải cao (`bang_bieu_do_thi.py`).
 * **Phụ trách Tài liệu khoa học mở & Kiểm chứng bằng chứng (`docs/`, `claims/`, `prompts/`):** Biên tập báo cáo tổng hợp (`Bao_Cao_Tong_Hop_KNHANES_2012.docx`), hoàn thiện 8 biểu mẫu thiết kế, lập Sổ đăng ký tuyên bố khoa học (`CLAIM_REGISTER.md`), ghi nhật ký prompt (`PROMPT_LOGS.md`) và rà soát tuân thủ đạo đức/ẩn danh hóa dữ liệu.
 
