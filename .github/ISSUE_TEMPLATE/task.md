@@ -13,4 +13,4 @@ assignees: []
 **Tiêu chí hoàn thành:**
 - [ ]
 
-**Người phụ trách:**  ·  **Người review:** 
+**Người phụ trách:** khtrangx  ·  **Người review:** quockhanh06
