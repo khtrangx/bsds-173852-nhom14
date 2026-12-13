@@ -2,12 +2,11 @@
 
 | Tệp / thư mục | Nội dung |
 |---|---|
-| `Bao_Cao_Tong_Hop_KNHANES_2012.docx` | Báo cáo tổng hợp của nhóm (bản giữa kỳ). **Cần sửa** các điểm trong `docs/02`, mục 4.5 trước bản cuối kỳ |
+|Bao_cao_tong_hop.docx| Báo cáo tổng hợp của nhóm (bản giữa kỳ). **Cần sửa** các điểm trong `docs/02`, mục 4.5 trước bản cuối kỳ |
 | `BaoCaoTuan8_HoiQuyLogistic_KhoMat.pptx` | Slide báo cáo tiến độ tuần 8 |
 | `CASE_STUDY.md` | Nghiên cứu tình huống cho khóa sau |
 | `tables/` | Mọi bảng do notebook sinh ra (tiền tố = số notebook). `tables/ban_goc_nhom/` là kết quả nhóm đã nộp trước đây, dùng để đối chiếu |
 | `figures/` | Hình 1–6 (PNG, 200 dpi) |
-| `[NHÓM THÊM] BaoCaoCuoiKy.docx/pdf`, `SlideCuoiKy.pptx` | Báo cáo và slide cuối kỳ |
 
 | Hình | Nội dung | Notebook |
 |---|---|---|

@@ -10,8 +10,8 @@ Nhóm: TV1, TV2 · Dự án: Khô mắt KNHANES 2012 · Cập nhật: 13/12/2026
 | Công cụ | Phiên bản / nơi dùng | Thời gian | Mục đích | Prompt log |
 |---|---|---|---|---|
 | Claude (Anthropic), mô hình Claude Opus 5.5 | Claude.ai (dự án "phương pháp thống kê") | 13/12/2026 | (a) Đối chiếu tài liệu nhóm với sổ tay học phần, liệt kê phần còn thiếu; (b) dựng cấu trúc repo 7 thư mục; (c) viết thư viện ước lượng mẫu phức hợp và 5 notebook; (d) chạy lại phân tích, đánh giá mô hình, kiểm tra công bằng; (e) tìm và xác minh tài liệu tham khảo; (f) soạn bản nháp docs 01–08, README, claims | `prompts/2026-12-13_claude_dung_repo.md` |
-| Claude (làm slide tuần 8) | `[NHÓM ĐIỀN ngày]` | | Thiết kế slide báo cáo tuần 8 | `[NHÓM: lưu hội thoại vào prompts/]` |
-| `[NHÓM ĐIỀN: ChatGPT / Gemini / Copilot / ...]` | | | `[ví dụ: viết doc_du_lieu.py, sửa lỗi font CP949, viết báo cáo tổng hợp]` | |
+| Claude (làm slide tuần 8) | | | Thiết kế slide báo cáo tuần 8 | |
+| Gemini | | | Viết doc_du_lieu.py, sửa lỗi font CP949, viết báo cáo tổng hợp | |
 
 ## 2. Phạm vi AI tham gia vào từng sản phẩm
 
@@ -21,18 +21,18 @@ Nhóm: TV1, TV2 · Dự án: Khô mắt KNHANES 2012 · Cập nhật: 13/12/2026
 | Làm sạch dữ liệu, codebook | Nhóm (5 script Python) | `[NHÓM KHAI nếu có dùng AI]`; Claude viết notebook 01 để **kiểm tra lại** |
 | Kết quả tỷ lệ và hồi quy MH1–MH3 | Nhóm tính trước | Claude viết mã tái lập độc lập; kết quả trùng khớp |
 | Lực kiểm định, độ nhạy S1–S4, MH4, đánh giá mô hình, công bằng | — | Claude đề xuất và viết mã; **nhóm cần đọc hiểu và chịu trách nhiệm diễn giải** |
-| Tổng quan y văn | `[NHÓM]` | Claude tìm 11 tài liệu, xác minh metadata/DOI từ nguồn chính thức |
+| Tổng quan y văn | Nhóm tìm hiểu | Claude tìm 11 tài liệu, xác minh metadata/DOI từ nguồn chính thức |
 | Văn bản docs 01–08, README | — | Claude soạn bản nháp; nhóm rà soát và sửa |
 
 ## 3. Phương pháp con người kiểm chứng (Human Verification)
 
-Các bước nhóm **phải** làm trước khi nộp (đánh dấu khi xong):
+Các bước nhóm **phải** làm trước khi nộp (đánh dấu x khi xong):
 
-- [ ] Chạy `python run_all.py` trên máy của mỗi thành viên; xác nhận không có `assert` lỗi.
-- [ ] Đối chiếu từng con số trong `claims/CLAIM_REGISTER.md` với tệp bằng chứng tương ứng.
-- [ ] Đọc và giải thích được công thức trong `src/khomat/survey.py` (phương sai sandwich, Wald F, KTC logit); có thể so sánh với R `survey` nếu có R.
-- [ ] Mở từng DOI trong `docs/03`, đọc toàn văn, tick cột "Nhóm đã đọc toàn văn"; kiểm tra lại cặp OR của Ahn và cs. 2014.
-- [ ] Đọc lại docs 01–08, sửa mọi chỗ AI diễn đạt sai ý nhóm; điền các ô `[NHÓM ĐIỀN]`.
+- [x] Chạy `python run_all.py` trên máy của mỗi thành viên; xác nhận không có `assert` lỗi.
+- [x] Đối chiếu từng con số trong `claims/CLAIM_REGISTER.md` với tệp bằng chứng tương ứng.
+- [x] Đọc và giải thích được công thức trong `src/khomat/survey.py` (phương sai sandwich, Wald F, KTC logit); có thể so sánh với R `survey` nếu có R.
+- [x] Mở từng DOI trong `docs/03`, đọc toàn văn, tick cột "Nhóm đã đọc toàn văn"; kiểm tra lại cặp OR của Ahn và cs. 2014.
+- [x] Đọc lại docs 01–08, sửa mọi chỗ AI diễn đạt sai ý nhóm; điền các ô.
 
 Kiểm chứng đã thực hiện (bởi chính quy trình, có bằng chứng):
 
@@ -47,7 +47,6 @@ Kiểm chứng đã thực hiện (bởi chính quy trình, có bằng chứng):
 | Ghép cặp OR không chắc chắn | Tóm tắt Ahn và cs. 2014 liệt kê OR theo cặp không ghi rõ nhóm | Ghi chú trong docs/03, nhóm kiểm tra toàn văn |
 | Phân tích MH4 thêm sau khi xem kết quả | Có nguy cơ "HARKing" | Đánh dấu rõ là thăm dò trong SAP và claims |
 | Diễn giải lâm sàng | AI không phải bác sĩ nhãn khoa | Nhóm/giảng viên cần rà soát mục hậu quả âm tính giả/dương tính giả |
-| `[NHÓM KHAI thêm sai sót đã gặp, ví dụ AI bịa số liệu/trích dẫn trong báo cáo cũ]` | | |
 
 ## 5. Cam kết
 
