@@ -36,7 +36,7 @@ Quy ước thiếu dữ liệu: ô trống = thiếu (mã gốc 8/88 'không áp
 | 26 | `nhom_tuoi` | Nhóm tuổi (mã số) | Ordinal | — | 1 = 19-29; 2 = 30-39; 3 = 40-49; 4 = 50-59; 5 = 60-69; 6 = 70 trở lên | Nhân khẩu học (tạo thêm) | 0.0 |
 | 27 | `nhom_tuoi_nhan` | Nhóm tuổi (nhãn chữ), cùng nội dung với nhom_tuoi. Chỉ để hiển thị bảng; khi chạy mô hình dùng nhom_tuoi. | Nominal (nhãn) | — | 19-29 = 19-29; 30-39 = 30-39; 40-49 = 40-49; 50-59 = 50-59; 60-69 = 60-69; 70+ = 70 trở lên | Nhân khẩu học (tạo thêm) | 0.0 |
 
-## Biến thêm trong `du_lieu_mo_hinh_2012.csv` (do notebook 01 tạo)
+## Biến thêm trong `du_lieu_mo_hinh_2012.csv` 
 
 | Tên biến | Mô tả | Kiểu | Khoảng hợp lệ |
 |---|---|---|---|
