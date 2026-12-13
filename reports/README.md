@@ -7,7 +7,6 @@
 | `CASE_STUDY.md` | Nghiên cứu tình huống cho khóa sau |
 | `tables/` | Mọi bảng do notebook sinh ra (tiền tố = số notebook). `tables/ban_goc_nhom/` là kết quả nhóm đã nộp trước đây, dùng để đối chiếu |
 | `figures/` | Hình 1–6 (PNG, 200 dpi) |
-| `[NHÓM THÊM] BaoCaoCuoiKy.docx/pdf`, `SlideCuoiKy.pptx` | Báo cáo và slide cuối kỳ |
 
 | Hình | Nội dung | Notebook |
 |---|---|---|
