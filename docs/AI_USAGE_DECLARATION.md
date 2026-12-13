@@ -18,7 +18,10 @@ Nhóm: TV1, TV2 · Dự án: Khô mắt KNHANES 2012 · Cập nhật: 13/12/2026
 | Sản phẩm | Do người làm | AI hỗ trợ |
 |---|---|---|
 | Câu hỏi nghiên cứu, giả thuyết H1–H4, chọn biến | Nhóm (báo cáo tuần 8) | Claude viết lại theo biểu mẫu PECO, không đổi nội dung |
-| Làm sạch dữ liệu, codebook | Nhóm (5 script Python) | `[NHÓM KHAI nếu có dùng AI]`; Nhóm viết notebook 01; Claude chạy lại để **kiểm tra** |
+| Đọc, làm sạch, chốt dữ liệu, codebook, kiểm tra dữ liệu thô | Nhóm (8 script trong `scripts/`, dữ liệu sạch, từ điển biến, codebook, báo cáo kiểm tra biến) | `[NHÓM KHAI nếu có dùng AI]`; Claude chỉ sửa đường dẫn cho chạy trong repo và chạy thử |
+| Notebook 01 (làm sạch/kiểm tra) | Nhóm | Claude chạy lại để **kiểm tra** |
+| Phân tích có trọng số, bảng biểu và đồ thị gốc (`reports/tables/ban_goc_nhom/`) | Nhóm (`phan_tich_co_trong_so.py`, `bang_bieu_do_thi.py`) | Claude chỉ sửa đường dẫn và chạy thử |
+| Báo cáo tổng hợp (.docx), slide tuần 8 | Nhóm | `[NHÓM KHAI nếu có dùng AI, xem mục 1]`; Claude chỉ đưa vào repo |
 | Kết quả tỷ lệ và hồi quy MH1–MH3 | Nhóm tính trước; nhóm viết notebook 02–03 tái lập | Claude chạy notebook; kết quả trùng khớp |
 | Lực kiểm định, độ nhạy S1–S4, MH4, đánh giá mô hình, công bằng | Nhóm (notebook 03–05) | Claude chạy notebook; **nhóm chịu trách nhiệm diễn giải** |
 | Tổng quan y văn | Nhóm tìm hiểu | Claude tìm 11 tài liệu, xác minh metadata/DOI từ nguồn chính thức |

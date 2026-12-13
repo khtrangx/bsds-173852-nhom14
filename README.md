@@ -128,4 +128,6 @@ GitHub Actions (`.github/workflows/reproduce.yml`) chạy lại toàn bộ pipel
 ---
 
 Trích dẫn dữ liệu: *Korea Disease Control and Prevention Agency. Korea National Health and Nutrition Examination Survey (KNHANES V-3), 2012.*
-Khai báo sử dụng AI: [`docs/AI_USAGE_DECLARATION.md`](docs/AI_USAGE_DECLARATION.md).
+Sản phẩm của nhóm: dữ liệu đã làm sạch và chốt, từ điển biến, codebook, 8 script xử lý và phân tích trong `scripts/`, 5 notebook, bảng biểu và đồ thị gốc (`reports/tables/ban_goc_nhom/`), báo cáo tổng hợp và slide tuần 8.
+
+Khai báo sử dụng AI: [`docs/AI_USAGE_DECLARATION.md`](docs/AI_USAGE_DECLARATION.md). Phần AI hỗ trợ được ghi theo từng sản phẩm ở mục 2 của tệp này.
