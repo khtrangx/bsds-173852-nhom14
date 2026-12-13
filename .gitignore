@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.DS_Store
+# Dữ liệu gốc KDCA: không phân phối lại
+data/raw/*.sav
+data/raw/*.sas7bdat
+!data/raw/README.md

@@ -1,0 +1,79 @@
+﻿Kết cục,Nhóm,n,Tỷ lệ có trọng số (%),CI 95% dưới,CI 95% trên,Tỷ lệ chưa trọng số (%)
+Khô mắt - bác sĩ chẩn đoán,Tất cả,5698,11.4,10.2,12.7,13.5
+Khô mắt - bác sĩ chẩn đoán,Giới: Nam,2368,6.4,5.2,7.7,7.6
+Khô mắt - bác sĩ chẩn đoán,Giới: Nữ,3330,16.3,14.5,18.3,17.6
+Khô mắt - bác sĩ chẩn đoán,Nhóm tuổi: 19-29,639,9.7,7.6,12.4,12.1
+Khô mắt - bác sĩ chẩn đoán,Nhóm tuổi: 30-39,943,11.3,9.1,13.9,11.5
+Khô mắt - bác sĩ chẩn đoán,Nhóm tuổi: 40-49,954,10.3,8.1,13.1,11.0
+Khô mắt - bác sĩ chẩn đoán,Nhóm tuổi: 50-59,1089,10.5,8.5,13.0,13.0
+Khô mắt - bác sĩ chẩn đoán,Nhóm tuổi: 60-69,1030,17.2,14.2,20.6,18.3
+Khô mắt - bác sĩ chẩn đoán,Nhóm tuổi: 70+,1043,12.4,9.7,15.6,14.1
+Khô mắt - bác sĩ chẩn đoán,Khu vực: Thành thị,4514,12.5,11.2,13.9,14.6
+Khô mắt - bác sĩ chẩn đoán,Khu vực: Nông thôn,1184,6.9,4.7,10.1,9.0
+Khô mắt - bác sĩ chẩn đoán,Học vấn: Tiểu học trở xuống,1411,11.9,9.7,14.7,13.7
+Khô mắt - bác sĩ chẩn đoán,Học vấn: THCS,579,13.0,10.2,16.5,15.4
+Khô mắt - bác sĩ chẩn đoán,Học vấn: THPT,1814,10.3,8.8,12.1,13.4
+Khô mắt - bác sĩ chẩn đoán,Học vấn: Đại học trở lên,1610,12.1,10.2,14.4,12.9
+Khô mắt - bác sĩ chẩn đoán,Thu nhập hộ: Thấp,1088,12.5,9.9,15.7,13.4
+Khô mắt - bác sĩ chẩn đoán,Thu nhập hộ: Trung bình thấp,1457,10.6,8.7,12.9,14.1
+Khô mắt - bác sĩ chẩn đoán,Thu nhập hộ: Trung bình cao,1475,9.9,8.0,12.0,12.5
+Khô mắt - bác sĩ chẩn đoán,Thu nhập hộ: Cao,1590,13.0,10.9,15.4,13.5
+Khô mắt - bác sĩ chẩn đoán,Tiếp xúc nắng/ngày: <2 giờ,3886,12.2,10.9,13.6,14.0
+Khô mắt - bác sĩ chẩn đoán,Tiếp xúc nắng/ngày: 2-5 giờ,1237,11.3,9.1,13.9,13.5
+Khô mắt - bác sĩ chẩn đoán,Tiếp xúc nắng/ngày: >=5 giờ,565,6.1,4.2,8.8,9.7
+Khô mắt - bác sĩ chẩn đoán,Tiền sử gia đình bệnh mắt: Không,4515,10.4,9.2,11.7,12.6
+Khô mắt - bác sĩ chẩn đoán,Tiền sử gia đình bệnh mắt: Có,1180,15.2,12.5,18.3,16.9
+Khô mắt - bác sĩ chẩn đoán,Từng phẫu thuật mắt: Không,4740,10.2,9.1,11.5,12.0
+Khô mắt - bác sĩ chẩn đoán,Từng phẫu thuật mắt: Có,957,19.4,16.1,23.2,20.7
+Khô mắt - có triệu chứng,Tất cả,5684,19.5,17.8,21.4,21.6
+Khô mắt - có triệu chứng,Giới: Nam,2362,12.4,10.6,14.6,13.5
+Khô mắt - có triệu chứng,Giới: Nữ,3322,26.4,24.1,28.9,27.3
+Khô mắt - có triệu chứng,Nhóm tuổi: 19-29,638,18.9,15.6,22.8,21.3
+Khô mắt - có triệu chứng,Nhóm tuổi: 30-39,942,18.1,15.3,21.4,19.6
+Khô mắt - có triệu chứng,Nhóm tuổi: 40-49,953,18.4,15.4,21.8,19.3
+Khô mắt - có triệu chứng,Nhóm tuổi: 50-59,1085,19.7,16.6,23.2,20.6
+Khô mắt - có triệu chứng,Nhóm tuổi: 60-69,1027,23.4,19.8,27.4,24.6
+Khô mắt - có triệu chứng,Nhóm tuổi: 70+,1039,21.5,18.2,25.2,23.5
+Khô mắt - có triệu chứng,Khu vực: Thành thị,4506,20.5,18.6,22.5,22.6
+Khô mắt - có triệu chứng,Khu vực: Nông thôn,1178,15.5,11.9,20.0,17.7
+Khô mắt - có triệu chứng,Học vấn: Tiểu học trở xuống,1410,22.9,19.6,26.5,24.5
+Khô mắt - có triệu chứng,Học vấn: THCS,578,19.3,15.5,23.8,20.4
+Khô mắt - có triệu chứng,Học vấn: THPT,1809,18.4,16.1,21.0,21.4
+Khô mắt - có triệu chứng,Học vấn: Đại học trở lên,1605,19.1,16.5,21.9,20.0
+Khô mắt - có triệu chứng,Thu nhập hộ: Thấp,1083,22.1,17.8,27.0,23.7
+Khô mắt - có triệu chứng,Thu nhập hộ: Trung bình thấp,1455,19.0,16.2,22.1,21.8
+Khô mắt - có triệu chứng,Thu nhập hộ: Trung bình cao,1470,18.1,15.6,21.1,20.9
+Khô mắt - có triệu chứng,Thu nhập hộ: Cao,1588,19.8,17.2,22.6,20.2
+Khô mắt - có triệu chứng,Tiếp xúc nắng/ngày: <2 giờ,3878,19.8,17.8,21.9,21.7
+Khô mắt - có triệu chứng,Tiếp xúc nắng/ngày: 2-5 giờ,1231,20.0,17.2,23.2,21.8
+Khô mắt - có triệu chứng,Tiếp xúc nắng/ngày: >=5 giờ,565,16.8,13.2,21.3,20.5
+Khô mắt - có triệu chứng,Tiền sử gia đình bệnh mắt: Không,4505,18.6,16.8,20.5,20.8
+Khô mắt - có triệu chứng,Tiền sử gia đình bệnh mắt: Có,1176,22.9,19.5,26.7,24.7
+Khô mắt - có triệu chứng,Từng phẫu thuật mắt: Không,4732,18.0,16.2,19.8,19.6
+Khô mắt - có triệu chứng,Từng phẫu thuật mắt: Có,951,29.9,26.2,33.9,31.4
+Khô mắt - chẩn đoán HOẶC triệu chứng,Tất cả,5684,21.1,19.5,22.9,23.7
+Khô mắt - chẩn đoán HOẶC triệu chứng,Giới: Nam,2361,13.6,11.7,15.8,15.0
+Khô mắt - chẩn đoán HOẶC triệu chứng,Giới: Nữ,3323,28.4,26.2,30.8,29.9
+Khô mắt - chẩn đoán HOẶC triệu chứng,Nhóm tuổi: 19-29,639,20.2,16.9,24.1,23.3
+Khô mắt - chẩn đoán HOẶC triệu chứng,Nhóm tuổi: 30-39,942,19.6,16.7,23.0,21.7
+Khô mắt - chẩn đoán HOẶC triệu chứng,Nhóm tuổi: 40-49,953,19.6,16.5,23.1,20.9
+Khô mắt - chẩn đoán HOẶC triệu chứng,Nhóm tuổi: 50-59,1085,21.4,18.2,24.9,22.8
+Khô mắt - chẩn đoán HOẶC triệu chứng,Nhóm tuổi: 60-69,1026,26.6,23.0,30.7,28.0
+Khô mắt - chẩn đoán HOẶC triệu chứng,Nhóm tuổi: 70+,1039,22.6,19.3,26.4,25.3
+Khô mắt - chẩn đoán HOẶC triệu chứng,Khu vực: Thành thị,4507,22.1,20.3,24.0,24.7
+Khô mắt - chẩn đoán HOẶC triệu chứng,Khu vực: Nông thôn,1177,17.0,13.4,21.4,20.1
+Khô mắt - chẩn đoán HOẶC triệu chứng,Học vấn: Tiểu học trở xuống,1409,24.2,20.8,28.0,26.5
+Khô mắt - chẩn đoán HOẶC triệu chứng,Học vấn: THCS,578,21.2,17.2,25.7,23.5
+Khô mắt - chẩn đoán HOẶC triệu chứng,Học vấn: THPT,1809,19.6,17.2,22.1,22.8
+Khô mắt - chẩn đoán HOẶC triệu chứng,Học vấn: Đại học trở lên,1606,21.5,18.9,24.3,23.0
+Khô mắt - chẩn đoán HOẶC triệu chứng,Thu nhập hộ: Thấp,1083,23.5,19.3,28.3,25.5
+Khô mắt - chẩn đoán HOẶC triệu chứng,Thu nhập hộ: Trung bình thấp,1455,20.4,17.6,23.5,24.1
+Khô mắt - chẩn đoán HOẶC triệu chứng,Thu nhập hộ: Trung bình cao,1470,19.9,17.3,22.8,23.2
+Khô mắt - chẩn đoán HOẶC triệu chứng,Thu nhập hộ: Cao,1588,21.6,19.0,24.4,22.5
+Khô mắt - chẩn đoán HOẶC triệu chứng,Tiếp xúc nắng/ngày: <2 giờ,3879,21.7,19.8,23.6,24.1
+Khô mắt - chẩn đoán HOẶC triệu chứng,Tiếp xúc nắng/ngày: 2-5 giờ,1230,21.2,18.2,24.4,23.4
+Khô mắt - chẩn đoán HOẶC triệu chứng,Tiếp xúc nắng/ngày: >=5 giờ,565,17.3,13.6,21.9,21.9
+Khô mắt - chẩn đoán HOẶC triệu chứng,Tiền sử gia đình bệnh mắt: Không,4505,20.0,18.3,21.9,22.8
+Khô mắt - chẩn đoán HOẶC triệu chứng,Tiền sử gia đình bệnh mắt: Có,1176,25.1,21.8,28.7,27.4
+Khô mắt - chẩn đoán HOẶC triệu chứng,Từng phẫu thuật mắt: Không,4731,19.4,17.7,21.2,21.6
+Khô mắt - chẩn đoán HOẶC triệu chứng,Từng phẫu thuật mắt: Có,952,32.4,28.7,36.4,34.2

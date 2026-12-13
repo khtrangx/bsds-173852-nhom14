@@ -1,0 +1,33 @@
+﻿Kết cục,Biến,Mức (so với tham chiếu),OR,CI 95% dưới,CI 95% trên,p
+Khô mắt - bác sĩ chẩn đoán,Giới,Nữ  (so với Nam),3.09,2.39,3.98,2.4357419284324833e-15
+Khô mắt - bác sĩ chẩn đoán,Nhóm tuổi,30-39  (so với 19-29),1.14,0.77,1.7,0.505617391128078
+Khô mắt - bác sĩ chẩn đoán,Nhóm tuổi,40-49  (so với 19-29),1.15,0.79,1.67,0.4593156194884871
+Khô mắt - bác sĩ chẩn đoán,Nhóm tuổi,50-59  (so với 19-29),1.49,1.01,2.21,0.04622841460840132
+Khô mắt - bác sĩ chẩn đoán,Nhóm tuổi,60-69  (so với 19-29),3.01,2.02,4.46,1.4660010309235677e-07
+Khô mắt - bác sĩ chẩn đoán,Nhóm tuổi,70+  (so với 19-29),1.78,1.12,2.83,0.014975605343301222
+Khô mắt - bác sĩ chẩn đoán,Học vấn,THCS  (so với Tiểu học trở xuống),1.55,1.07,2.24,0.020134735608803023
+Khô mắt - bác sĩ chẩn đoán,Học vấn,THPT  (so với Tiểu học trở xuống),1.85,1.26,2.71,0.0018182739780830649
+Khô mắt - bác sĩ chẩn đoán,Học vấn,Đại học trở lên  (so với Tiểu học trở xuống),2.09,1.34,3.24,0.0012016951937225534
+Khô mắt - bác sĩ chẩn đoán,Thu nhập hộ,Trung bình thấp  (so với Thấp),0.86,0.6,1.24,0.4227380426962008
+Khô mắt - bác sĩ chẩn đoán,Thu nhập hộ,Trung bình cao  (so với Thấp),0.83,0.58,1.18,0.2945523927983151
+Khô mắt - bác sĩ chẩn đoán,Thu nhập hộ,Cao  (so với Thấp),1.06,0.72,1.56,0.7694769852168211
+Khô mắt - bác sĩ chẩn đoán,Tiếp xúc nắng/ngày,2-5 giờ  (so với <2 giờ),1.08,0.84,1.39,0.5483573648904836
+Khô mắt - bác sĩ chẩn đoán,Tiếp xúc nắng/ngày,>=5 giờ  (so với <2 giờ),0.7,0.45,1.08,0.10806969300267291
+Khô mắt - bác sĩ chẩn đoán,Từng phẫu thuật mắt,Có  (so với Không),1.93,1.5,2.49,9.077976030401448e-07
+Khô mắt - bác sĩ chẩn đoán,Tiền sử gia đình bệnh mắt,Có  (so với Không),1.52,1.16,1.99,0.0024775712751280952
+Khô mắt - có triệu chứng,Giới,Nữ  (so với Nam),2.65,2.13,3.3,1.8841284018347027e-15
+Khô mắt - có triệu chứng,Nhóm tuổi,30-39  (so với 19-29),0.95,0.69,1.31,0.7469380485569372
+Khô mắt - có triệu chứng,Nhóm tuổi,40-49  (so với 19-29),1.01,0.77,1.33,0.9402996579517762
+Khô mắt - có triệu chứng,Nhóm tuổi,50-59  (so với 19-29),1.13,0.83,1.55,0.43732237846227834
+Khô mắt - có triệu chứng,Nhóm tuổi,60-69  (so với 19-29),1.45,1.04,2.02,0.02880960821435289
+Khô mắt - có triệu chứng,Nhóm tuổi,70+  (so với 19-29),1.01,0.65,1.55,0.973752915818672
+Khô mắt - có triệu chứng,Học vấn,THCS  (so với Tiểu học trở xuống),0.99,0.71,1.37,0.9521355507619297
+Khô mắt - có triệu chứng,Học vấn,THPT  (so với Tiểu học trở xuống),1.16,0.82,1.65,0.40192462919618166
+Khô mắt - có triệu chứng,Học vấn,Đại học trở lên  (so với Tiểu học trở xuống),1.19,0.81,1.74,0.3735791701019663
+Khô mắt - có triệu chứng,Thu nhập hộ,Trung bình thấp  (so với Thấp),0.86,0.61,1.21,0.3854400528782021
+Khô mắt - có triệu chứng,Thu nhập hộ,Trung bình cao  (so với Thấp),0.88,0.6,1.28,0.49264857475303675
+Khô mắt - có triệu chứng,Thu nhập hộ,Cao  (so với Thấp),0.94,0.64,1.38,0.7458693041243691
+Khô mắt - có triệu chứng,Tiếp xúc nắng/ngày,2-5 giờ  (so với <2 giờ),1.2,0.97,1.48,0.08897881237743244
+Khô mắt - có triệu chứng,Tiếp xúc nắng/ngày,>=5 giờ  (so với <2 giờ),1.09,0.77,1.56,0.6125971920309692
+Khô mắt - có triệu chứng,Từng phẫu thuật mắt,Có  (so với Không),1.85,1.49,2.29,5.90131712951416e-08
+Khô mắt - có triệu chứng,Tiền sử gia đình bệnh mắt,Có  (so với Không),1.34,1.05,1.7,0.018508807733979903
