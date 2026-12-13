@@ -54,6 +54,6 @@ Kiểm chứng đã thực hiện (bởi chính quy trình, có bằng chứng):
 ## 5. Cam kết
 
 Nhóm cam kết: (1) mọi kết luận trong báo cáo đều có bằng chứng do mã nguồn sinh ra hoặc tài liệu đã kiểm chứng; (2) không có trích dẫn giả;
-(3) toàn bộ lịch sử prompt quan trọng được lưu trong `prompts/`.
+(3) toàn bộ lịch sử prompt quan trọng được lưu trong `prompts/PROMPT_LOG.md`.
 
 Chữ ký: Lê Quốc Khánh `[ ]` · Đào Khánh Trang `[ ]`
