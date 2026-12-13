@@ -12,5 +12,3 @@
 ### Sửa
 - Ghi nhận sai lệch trong báo cáo cũ: n đa biến 5.160 → 5.341/5.329; 15 → 14 ca dg = 0 & ds thiếu; số liệu lời văn mục 7.2 (xem docs/02 mục 4.5).
 
-## [0.5.0] – Giữa kỳ - 15/11/2026
-- Dữ liệu phân tích, codebook, kết quả tỷ lệ và hồi quy MH1–MH3, báo cáo tổng hợp, slide tuần 8.
