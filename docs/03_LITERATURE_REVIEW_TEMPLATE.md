@@ -7,7 +7,7 @@
 | Cơ sở dữ liệu | PubMed/PubMed Central, Google Scholar, Semantic Scholar; trang tạp chí (Elsevier, BMC, Oxford Academic, JSS) để xác minh |
 | Thời gian | Không giới hạn năm bắt đầu; tìm đến tháng 12/2026 |
 | Ngôn ngữ | Tiếng Anh |
-| Ngày tìm | 13/12/2026 (lượt tìm do Claude hỗ trợ, xem `prompts/`) + `[NHÓM ĐIỀN các lượt tìm trước đó của nhóm]` |
+| Ngày tìm | 06/10/2026 đến 13/12/2026 |
 
 Chuỗi tìm kiếm (PubMed):
 

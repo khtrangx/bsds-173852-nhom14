@@ -13,4 +13,4 @@ assignees: []
 **Tiêu chí hoàn thành:**
 - [ ]
 
-**Người phụ trách:** @<tài khoản GitHub>  ·  **Người review:** @<tài khoản GitHub>
+**Người phụ trách:**  ·  **Người review:** 

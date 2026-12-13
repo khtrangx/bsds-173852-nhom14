@@ -6,7 +6,6 @@ Các gói phát hành chính thức kèm mã nguồn đóng băng. Mỗi bản p
 | Phiên bản | Mốc | Ghi chú phát hành |
 |---|---|---|
 | v1.0.0 | Cuối kỳ | [`v1.0.0/RELEASE_NOTES.md`](v1.0.0/RELEASE_NOTES.md) |
-| `[v0.5.0]` | Giữa kỳ | `[NHÓM: nếu đã nộp giữa kỳ, tạo tag cho commit tương ứng]` |
 
 ## Cách tạo Release v1.0.0
 
