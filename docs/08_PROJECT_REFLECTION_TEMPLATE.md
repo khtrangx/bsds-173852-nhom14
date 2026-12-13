@@ -14,12 +14,12 @@
 | Báo cáo ghi n = 5.160 nhưng mô hình thật có n = 5.341/5.329; vài con số trong lời văn lệch bảng | Pipeline tự đối chiếu với bảng gốc bằng `assert`; claim register | Viết số liệu từ bảng do code sinh ra, không gõ tay |
 | Mô hình "tốt về trung bình" nhưng bất công theo giới khi áp ngưỡng | Đánh giá theo phân nhóm | Luôn đánh giá hiệu năng theo nhóm nhạy cảm |
 
-## B. Phần nhóm tự viết `[BẮT BUỘC ĐIỀN]`
+## B. Phần nhóm tự viết.
 
 ### B1. Bài học kinh nghiệm cá nhân
 
-- **Lê Quốc Khánh**: `[Viết 5–10 câu: khó khăn lớn nhất, sai lầm ban đầu (ví dụ chọn sai kiểm định, quên trọng số), điều học được]`
-- **Đào Khánh Trang**: `[Viết 5–10 câu]`
+- **Lê Quốc Khánh**: Trong khoa học dữ liệu y sinh, độ tin cậy của kết luận thống kê được quyết định ngay ở bước kiểm toán ngữ nghĩa dữ liệu và tôn trọng thiết kế mẫu ban đầu, chứ không nằm ở độ phức tạp của thuật toán chạy ở bước cuối.
+- **Đào Khánh Trang**: Trong dịch tễ học y sinh, "tỷ lệ được chẩn đoán" phản ánh hành vi tiếp cận dịch vụ y tế chứ không đồng nhất với gánh nặng bệnh thực tế — vì vậy việc thiết kế nhiều tầng biến kết cục và kiểm soát thiên lệch nhân quả quan trọng hơn việc chạy một mô hình đơn lẻ.
 
 ### B2. Làm việc nhóm và quy trình GitHub
 
