@@ -3,7 +3,7 @@
 | Mục | Nội dung |
 |---|---|
 | Phiên bản SAP | 1.0 |
-| Ngày khóa SAP | `[NHÓM ĐIỀN: ngày thật nhóm chốt kế hoạch, TRƯỚC khi chạy mô hình chính thức]` |
+| Ngày khóa SAP | `6/12/2026` |
 | Lịch sử thay đổi | v1.0 (13/12/2026): bổ sung tính lực kiểm định, mục 5 đánh giá mô hình và mục 6 phân tích độ nhạy để khớp sổ tay học phần. Phân tích MH4 được thêm **sau** khi xem kết quả và được đánh dấu là thăm dò |
 
 > Ghi chú trung thực: các mô hình MH1–MH3 đã được nhóm chạy trước khi tài liệu này được viết lại thành biểu mẫu. Danh sách biến, mức tham chiếu và
