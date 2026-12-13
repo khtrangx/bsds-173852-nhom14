@@ -47,7 +47,6 @@ Kiểm chứng đã thực hiện (bởi chính quy trình, có bằng chứng):
 | Ghép cặp OR không chắc chắn | Tóm tắt Ahn và cs. 2014 liệt kê OR theo cặp không ghi rõ nhóm | Ghi chú trong docs/03, nhóm kiểm tra toàn văn |
 | Phân tích MH4 thêm sau khi xem kết quả | Có nguy cơ "HARKing" | Đánh dấu rõ là thăm dò trong SAP và claims |
 | Diễn giải lâm sàng | AI không phải bác sĩ nhãn khoa | Nhóm/giảng viên cần rà soát mục hậu quả âm tính giả/dương tính giả |
-| `[NHÓM KHAI thêm sai sót đã gặp, ví dụ AI bịa số liệu/trích dẫn trong báo cáo cũ]` | | |
 
 ## 5. Cam kết
 
