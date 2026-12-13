@@ -4,6 +4,7 @@ Chạy từ bất kỳ thư mục nào; đường dẫn tính theo thư mục g�
 
 | Bước | Script | Đọc | Ghi |
 |---|---|---|---|
+| tải | `tai_du_lieu.py` | tệp tải từ KDCA (Downloads hoặc đường dẫn) | `data/raw/hn12_eye.sav`, `data/hn12_eye.sav.sha256`; `--chay` chạy cả pipeline |
 | 0 | `doc_du_lieu.py` | `data/raw/hn12_eye.sav` | `data/dictionary/tu_dien_bien_hn12_eye.csv` |
 | 0b | `sua_font_csv.py` | `data/dictionary/tu_dien_bien_hn12_eye.csv` | (ghi đè, sửa mã hóa) |
 | 0c | `kiem_tra_du_lieu_tho.py` | `data/raw/hn12_eye.sav` (hoặc đường dẫn truyền vào) | `reports/tables/bao_cao_kiem_tra_bien.csv`, `bao_cao_kiem_tra_tong_quan.txt` |
