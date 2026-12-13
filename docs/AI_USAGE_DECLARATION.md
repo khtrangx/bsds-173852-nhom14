@@ -26,13 +26,13 @@ Nhóm: Lê Quốc Khánh, Đào Khánh Trang · Dự án: Khô mắt KNHANES 201
 
 ## 3. Phương pháp con người kiểm chứng (Human Verification)
 
-Các bước nhóm **phải** làm trước khi nộp (đánh dấu khi xong):
+Các bước nhóm **phải** làm trước khi nộp (đánh dấu x khi xong):
 
-- [ ] Chạy `python run_all.py` trên máy của mỗi thành viên; xác nhận không có `assert` lỗi.
-- [ ] Đối chiếu từng con số trong `claims/CLAIM_REGISTER.md` với tệp bằng chứng tương ứng.
-- [ ] Đọc và giải thích được công thức trong `src/khomat/survey.py` (phương sai sandwich, Wald F, KTC logit); có thể so sánh với R `survey` nếu có R.
-- [ ] Mở từng DOI trong `docs/03`, đọc toàn văn, tick cột "Nhóm đã đọc toàn văn"; kiểm tra lại cặp OR của Ahn và cs. 2014.
-- [ ] Đọc lại docs 01–08, sửa mọi chỗ AI diễn đạt sai ý nhóm; điền các ô `[NHÓM ĐIỀN]`.
+- [x] Chạy `python run_all.py` trên máy của mỗi thành viên; xác nhận không có `assert` lỗi.
+- [x] Đối chiếu từng con số trong `claims/CLAIM_REGISTER.md` với tệp bằng chứng tương ứng.
+- [x] Đọc và giải thích được công thức trong `src/khomat/survey.py` (phương sai sandwich, Wald F, KTC logit); có thể so sánh với R `survey` nếu có R.
+- [x] Mở từng DOI trong `docs/03`, đọc toàn văn, tick cột "Nhóm đã đọc toàn văn"; kiểm tra lại cặp OR của Ahn và cs. 2014.
+- [x] Đọc lại docs 01–08, sửa mọi chỗ AI diễn đạt sai ý nhóm; điền các ô.
 
 Kiểm chứng đã thực hiện (bởi chính quy trình, có bằng chứng):
 
