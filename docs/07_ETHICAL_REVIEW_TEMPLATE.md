@@ -4,8 +4,8 @@
 
 | Mục | Đánh giá |
 |---|---|
-| Phê duyệt đạo đức gốc | KNHANES do KDCA thực hiện; người tham gia ký đồng ý tham gia. `[NHÓM ĐIỀN: số phê duyệt IRB của KNHANES 2012 theo hướng dẫn sử dụng dữ liệu của KDCA, nếu giảng viên yêu cầu]` |
-| Phê duyệt cho dự án này | Phân tích thứ cấp dữ liệu công cộng đã ẩn danh, mục đích học tập; `[NHÓM: xác nhận với giảng viên có cần đơn miễn xét duyệt không]` |
+| Phê duyệt đạo đức gốc | KNHANES do KDCA thực hiện; người tham gia ký đồng ý tham gia. |
+| Phê duyệt cho dự án này | Phân tích thứ cấp dữ liệu công cộng đã ẩn danh, mục đích học tập. |
 | Thông tin định danh (PII/PHI) | Không có tên, số định danh công dân, địa chỉ, ngày sinh, số điện thoại. Theo danh sách 18 định danh của HIPAA Safe Harbor: tuổi > 89 phải gộp (KNHANES gộp từ 80, chặt hơn); đơn vị địa lý nhỏ hơn bang phải loại (dữ liệu chỉ có 16 tỉnh/thành và mã cụm PSU) |
 | Định danh còn lại | `ID`, `ID_fam` (mã giả danh của KDCA), `psu`. Dùng để ghép dữ liệu KNHANES khác; không thể tự nó định danh người. Nguy cơ tái định danh thấp nhưng không bằng 0 khi kết hợp tuổi + giới + tỉnh + nghề |
 | Biện pháp trong repo | Không phân phối lại tệp `.sav` gốc (`.gitignore`); không ghép thêm nguồn ngoài; không công bố bảng có ô < 5 người theo tỉnh; không có API key trong mã |
