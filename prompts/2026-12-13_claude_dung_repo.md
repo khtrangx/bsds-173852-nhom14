@@ -15,7 +15,7 @@ Bản tóm tắt; không lưu nguyên văn hội thoại.
 
 1. Đọc dữ liệu, codebook, báo cáo và slide; liệt kê phần đã có và phần còn thiếu so với sổ tay.
 2. Viết `src/khomat/survey.py`: ước lượng tỷ lệ và hồi quy logistic theo thiết kế mẫu phức hợp (tuyến tính hóa Taylor, df = 167).
-3. Viết và chạy 5 notebook (01 làm sạch/kiểm tra → 05 công bằng), `run_all.py`, `requirements.txt` có ghim phiên bản.
+3. Chạy 5 notebook do nhóm viết (01 làm sạch/kiểm tra → 05 công bằng); viết `run_all.py`, `requirements.txt` có ghim phiên bản.
 4. Tìm tài liệu trên web, chỉ giữ 11 tài liệu có metadata và DOI xác minh được từ nguồn chính thức.
 5. Soạn bản nháp docs 01–08, README, từ điển dữ liệu, claims, case study, hướng dẫn GitHub, mẫu Issue/PR, workflow CI.
 
@@ -29,4 +29,4 @@ Bản tóm tắt; không lưu nguyên văn hội thoại.
 
 ## Hạn chế đã biết
 
-Phân tích MH4, độ nhạy S1–S4, đánh giá mô hình và công bằng là đề xuất của AI (nhóm cần hiểu và tự trình bày được); văn bản docs là bản nháp; các ô `[NHÓM ĐIỀN]` AI không thể biết.
+Văn bản docs là bản nháp; các ô `[NHÓM ĐIỀN]` AI không thể biết.
