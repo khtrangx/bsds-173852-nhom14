@@ -11,3 +11,4 @@ Ghi prompt quan trọng và lý do dùng. Prompt ghi dạng tóm tắt.
 | 13/12/2026 | Claude Opus 5.5 | Viết script lấy và kiểm tra tệp gốc hn12_eye.sav | Tái lập từ dữ liệu gốc KDCA | `scripts/tai_du_lieu.py` | Thử với tệp giả; `[NHÓM ĐIỀN: chạy với tệp thật]` |
 | `[NHÓM ĐIỀN]` | Claude | `[NHÓM ĐIỀN]` | Làm slide tuần 8 | `[NHÓM ĐIỀN]` | `[NHÓM ĐIỀN]` |
 | `[NHÓM ĐIỀN]` | Gemini | `[NHÓM ĐIỀN]` | Viết `doc_du_lieu.py`, sửa lỗi font CP949, viết báo cáo tổng hợp | `[NHÓM ĐIỀN]` | `[NHÓM ĐIỀN]` |
+| 11/12/2026 | Gemini (TV1) | `[NHÓM ĐIỀN]` | Làm biểu đồ, bảng biểu (lý do: chưa có kiến thức) | Biểu đồ, bảng biểu | `[NHÓM ĐIỀN]` |
