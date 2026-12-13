@@ -17,10 +17,10 @@ try:
 except ImportError:
     stats = None
 
-THU_MUC = os.path.dirname(os.path.abspath(__file__))
-FILE_VAO = os.path.join(THU_MUC, "du_lieu_kho_mat_phan_tich_2012.csv")
-FILE_HOI_QUY = os.path.join(THU_MUC, "ket_qua_hoi_quy_2012.csv")
-THU_MUC_RA = os.path.join(THU_MUC, "bang_bieu_do_thi")
+GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # thư mục gốc repo
+FILE_VAO = os.path.join(GOC, "data", "processed", "du_lieu_kho_mat_phan_tich_2012.csv")
+FILE_HOI_QUY = os.path.join(GOC, "reports", "tables", "ban_goc_nhom", "ket_qua_hoi_quy_2012.csv")
+THU_MUC_RA = os.path.join(GOC, "reports", "tables", "ban_goc_nhom")
 os.makedirs(THU_MUC_RA, exist_ok=True)
 
 N_THO = 7444            # số người trong file thô hn12_eye (dùng cho sơ đồ chọn mẫu)
@@ -75,7 +75,7 @@ def so(n):
 # ĐỌC DỮ LIỆU
 # =====================================================================
 if not os.path.exists(FILE_VAO):
-    raise SystemExit(f"Không tìm thấy {FILE_VAO}\nHãy chạy buoc1_chot_du_lieu_moi.py trước.")
+    raise SystemExit(f"Không tìm thấy {FILE_VAO}\nHãy chạy scripts/chot_du_lieu_moi.py trước.")
 df = pd.read_csv(FILE_VAO, encoding="utf-8-sig")
 df["_cum"] = df["kstrata"].astype(int).astype(str) + "_" + df["psu"].astype(str)
 BAC_TU_DO = df["_cum"].nunique() - df["kstrata"].nunique()

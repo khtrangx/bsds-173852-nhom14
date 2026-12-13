@@ -5,8 +5,9 @@ from datetime import date
 import numpy as np
 import pandas as pd
 
-THU_MUC = os.path.dirname(os.path.abspath(__file__))
-FILE_VAO = sys.argv[1] if len(sys.argv) > 1 else os.path.join(THU_MUC, "du_lieu_kho_mat_phan_tich_2012.csv")
+GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # thư mục gốc repo
+THU_MUC = os.path.join(GOC, "data", "dictionary")  # nơi lưu codebook
+FILE_VAO = sys.argv[1] if len(sys.argv) > 1 else os.path.join(GOC, "data", "processed", "du_lieu_kho_mat_phan_tich_2012.csv")
 COT_TRONG_SO = "wt_itvex"
 
 # =====================================================================
@@ -164,7 +165,7 @@ MO_TA = {
 # ĐỌC DỮ LIỆU
 # =====================================================================
 if not os.path.exists(FILE_VAO):
-    raise SystemExit(f"Không tìm thấy file: {FILE_VAO}\nHãy chạy buoc1_chot_du_lieu_moi.py trước.")
+    raise SystemExit(f"Không tìm thấy file: {FILE_VAO}\nHãy chạy scripts/chot_du_lieu_moi.py trước.")
 df = pd.read_csv(FILE_VAO, encoding="utf-8-sig")
 w = df[COT_TRONG_SO] if COT_TRONG_SO in df.columns else pd.Series(np.nan, index=df.index)
 print(f"Đã đọc {os.path.basename(FILE_VAO)}: {len(df)} dòng, {df.shape[1]} cột")

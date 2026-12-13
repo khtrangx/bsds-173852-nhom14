@@ -2,8 +2,8 @@ import os
 import pyreadstat
 import pandas as pd
 
-current_dir = os.path.dirname(os.path.abspath(__file__))
-sav_path = os.path.join(current_dir, "hn12_eye.sav")
+GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # thư mục gốc repo
+sav_path = os.path.join(GOC, "data", "raw", "hn12_eye.sav")
 
 # 1. Đọc dữ liệu gốc
 df, _ = pyreadstat.read_sav(sav_path, encoding="latin1")
@@ -29,7 +29,7 @@ for col in missing_8_9:
     df_clean[col] = df_clean[col].replace({8.0: pd.NA, 9.0: pd.NA, 88.0: pd.NA, 99.0: pd.NA})
 
 # 5. Xuất ra tệp CSV sạch để chạy thống kê (SPSS / Python / R)
-out_clean = os.path.join(current_dir, "du_lieu_kho_mat_sach_2012.csv")
+out_clean = os.path.join(GOC, "data", "processed", "du_lieu_kho_mat_sach_2012.csv")
 df_clean.to_csv(out_clean, index=False, encoding="utf-8-sig")
 
 print(f"Hoàn tất! Số mẫu người trưởng thành (>= 19 tuổi): {len(df_clean)} dòng, {df_clean.shape[1]} cột.")
