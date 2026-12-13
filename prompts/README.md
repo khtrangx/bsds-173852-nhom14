@@ -4,7 +4,7 @@ Theo mục 4.1 của sổ tay học phần: lưu mọi hội thoại/prompt quan
 
 | Tệp | Công cụ | Ngày | Nội dung | Trạng thái |
 |---|---|---|---|---|
-| `2026-12-13_claude_dung_repo.md` | Claude | 13/12/2026 | Đối chiếu sổ tay, dựng repo, tái lập phân tích, tài liệu | Đã ghi |
+| `2026-12-13_claude_dung_repo.md` | Claude | 13/12/2026 | Đối chiếu sổ tay, sắp xếp bài của nhóm lên repo, chạy lại kiểm tra, soạn nháp tài liệu | Đã ghi |
 | `TEMPLATE_prompt_log.md` | — | — | Mẫu để nhóm ghi các lần dùng AI khác | Mẫu |
 
 Quy tắc đặt tên: `yyyy-mm-dd_<công-cụ>_<chủ-đề>.md`. Có thể xuất hội thoại (Claude/ChatGPT đều có chức năng chia sẻ/xuất) rồi dán vào tệp theo mẫu.
