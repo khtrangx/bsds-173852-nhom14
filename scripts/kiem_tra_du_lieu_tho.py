@@ -3,8 +3,9 @@ import sys
 import numpy as np
 import pandas as pd
 
-THU_MUC = os.path.dirname(os.path.abspath(__file__))
-FILE_VAO = sys.argv[1] if len(sys.argv) > 1 else os.path.join(THU_MUC, "hn12_eye.sav")
+GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # thư mục gốc repo
+THU_MUC = os.path.join(GOC, "reports", "tables")  # nơi lưu báo cáo
+FILE_VAO = sys.argv[1] if len(sys.argv) > 1 else os.path.join(GOC, "data", "raw", "hn12_eye.sav")
 
 # Mã "không áp dụng / không trả lời" theo hướng dẫn KNHANES: (không áp dụng, không trả lời)
 CAP_MA = [(8888, 9999), (888.88, 999.99), (888, 999), (88, 99), (8, 9)]

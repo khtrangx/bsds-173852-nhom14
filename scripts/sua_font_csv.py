@@ -1,8 +1,8 @@
 import os
 import pandas as pd
 
-current_dir = os.path.dirname(os.path.abspath(__file__))
-csv_path = os.path.join(current_dir, "tu_dien_bien_hn12_eye.csv")
+GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # thư mục gốc repo
+csv_path = os.path.join(GOC, "data", "dictionary", "tu_dien_bien_hn12_eye.csv")
 
 df_dict = pd.read_csv(csv_path)
 df_dict["Nhan_Tieng_Han"] = df_dict["Nhan_Tieng_Han"].apply(
