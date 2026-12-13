@@ -1,0 +1,8 @@
+﻿Mục,Nội dung
+Nguồn,"KNHANES 2012 (hn12_eye), người từ 19 tuổi trở lên."
+Trọng số / thiết kế mẫu,wt_itvex; tầng kstrata; cụm psu. Phương sai tuyến tính hóa Taylor.
+Khoảng tin cậy,"KTC 95% tính theo thang logit, bậc tự do = số cụm - số tầng."
+% chưa trọng số,Chỉ để mô tả mẫu. KHÔNG dùng để suy ra tỷ lệ trong dân số.
+Dữ liệu thiếu,Tỷ lệ tính trên số người có giá trị hợp lệ của từng biến.
+Bảng 2,Mỗi ô là tỷ lệ khô mắt trong nhóm đó. Chưa hiệu chỉnh nhiễu; xem kết quả hồi quy để hiệu chỉnh.
+Diễn giải,"Cắt ngang một năm: chỉ nói về mối liên quan, không phải nhân quả."
