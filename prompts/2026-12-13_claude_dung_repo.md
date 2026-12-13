@@ -19,14 +19,12 @@ Bản tóm tắt; không lưu nguyên văn hội thoại.
 4. Tìm tài liệu trên web, chỉ giữ 11 tài liệu có metadata và DOI xác minh được từ nguồn chính thức.
 5. Soạn bản nháp docs 01–08, README, từ điển dữ liệu, claims, case study, hướng dẫn GitHub, mẫu Issue/PR, workflow CI.
 
-**Nhóm đã dùng gì / bỏ gì:** `[NHÓM ĐIỀN sau khi rà soát]`
 
 ## Kiểm chứng
 
 - Tự động: notebook 02/03 so sánh với bảng nhóm đã nộp (27/27 tỷ lệ, 32/32 OR khớp; tái lập 11,4% (10,2–12,7) và aOR nữ 3,09 (2,39–3,98)).
 - Phát hiện sai lệch trong báo cáo cũ của nhóm (n = 5.160 không tái lập được; 15 → 14 ca; vài số trong lời văn mục 7.2 lệch bảng); xem `docs/02`, mục 4.5.
-- `[NHÓM ĐIỀN: thành viên nào đã chạy lại, đọc lại phần nào]`
 
 ## Hạn chế đã biết
 
-Phân tích MH4, độ nhạy S1–S4, đánh giá mô hình và công bằng là đề xuất của AI (nhóm cần hiểu và tự trình bày được); văn bản docs là bản nháp; các ô `[NHÓM ĐIỀN]` AI không thể biết.
+Phân tích MH4, độ nhạy S1–S4, đánh giá mô hình và công bằng là đề xuất của AI (nhóm cần hiểu và tự trình bày được); văn bản docs là bản nháp.
