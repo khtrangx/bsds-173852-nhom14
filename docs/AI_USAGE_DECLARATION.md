@@ -21,7 +21,7 @@ Nhóm: TV1, TV2 · Dự án: Khô mắt KNHANES 2012 · Cập nhật: 13/12/2026
 | Làm sạch dữ liệu, codebook | Nhóm (5 script Python) | `[NHÓM KHAI nếu có dùng AI]`; Claude viết notebook 01 để **kiểm tra lại** |
 | Kết quả tỷ lệ và hồi quy MH1–MH3 | Nhóm tính trước | Claude viết mã tái lập độc lập; kết quả trùng khớp |
 | Lực kiểm định, độ nhạy S1–S4, MH4, đánh giá mô hình, công bằng | — | Claude đề xuất và viết mã; **nhóm cần đọc hiểu và chịu trách nhiệm diễn giải** |
-| Tổng quan y văn | `[NHÓM]` | Claude tìm 11 tài liệu, xác minh metadata/DOI từ nguồn chính thức |
+| Tổng quan y văn | Nhóm tìm hiểu | Claude tìm 11 tài liệu, xác minh metadata/DOI từ nguồn chính thức |
 | Văn bản docs 01–08, README | — | Claude soạn bản nháp; nhóm rà soát và sửa |
 
 ## 3. Phương pháp con người kiểm chứng (Human Verification)
