@@ -9,7 +9,7 @@ Nhóm: TV1, TV2 · Dự án: Khô mắt KNHANES 2012 · Cập nhật: 13/12/2026
 
 | Công cụ | Phiên bản / nơi dùng | Thời gian | Mục đích | Prompt log |
 |---|---|---|---|---|
-| Claude (Anthropic), mô hình Claude Opus 5.5 | Claude.ai (dự án "phương pháp thống kê") | 13/12/2026 | (a) Đối chiếu tài liệu nhóm với sổ tay học phần, liệt kê phần còn thiếu; (b) dựng cấu trúc repo 7 thư mục; (c) viết thư viện ước lượng mẫu phức hợp `src/khomat/`; (d) chạy 5 notebook do nhóm viết để chạy lại phân tích, đánh giá mô hình, kiểm tra công bằng; (e) tìm và xác minh tài liệu tham khảo; (f) soạn bản nháp docs 01–08, README, claims | `prompts/2026-12-13_claude_dung_repo.md` |
+| Claude (Anthropic), mô hình Claude Opus 5.5 | Claude.ai (dự án "phương pháp thống kê") | 13/12/2026 | (a) Đối chiếu tài liệu nhóm với sổ tay học phần, liệt kê phần còn thiếu; (b) dựng cấu trúc repo 7 thư mục; (c) viết thư viện ước lượng mẫu phức hợp `src/khomat/`; (d) chạy 5 notebook do nhóm viết để chạy lại phân tích, đánh giá mô hình, kiểm tra công bằng; (e) tìm và xác minh tài liệu tham khảo; (f) soạn bản nháp docs 01–08, README, claims | `prompts/PROMPT_LOG.md` |
 | Claude (làm slide tuần 8) | | | Thiết kế slide báo cáo tuần 8 | |
 | Gemini | | | Viết doc_du_lieu.py, sửa lỗi font CP949, viết báo cáo tổng hợp | |
 
