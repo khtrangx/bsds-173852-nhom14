@@ -2,20 +2,10 @@
 
 | Mục | Nội dung |
 |---|---|
-| Ngày | yyyy-mm-dd |
-| Công cụ / mô hình | ví dụ ChatGPT GPT-x, Gemini, Claude, Copilot |
-| Người dùng | <thành viên> |
+| Ngày | 11/12/2026 |
+| Công cụ / mô hình | Gemini |
+| Người dùng | Quốc Khánh |
 | Liên kết hội thoại (nếu có) | |
-| Lý do sử dụng (justification) | Vì sao cần AI cho việc này, vì sao không tự làm |
-| Sản phẩm bị ảnh hưởng | Tệp nào trong repo dùng đầu ra của AI |
+| Lý do sử dụng (justification) | Chưa có kiến thức |
+| Sản phẩm bị ảnh hưởng | Biểu đồ, bảng biểu |
 
-## Prompt 1
-```
-<dán nguyên văn prompt>
-```
-**Tóm tắt phản hồi của AI:** ...
-**Nhóm đã dùng gì / bỏ gì:** ...
-**Kiểm chứng:** nhóm kiểm tra lại bằng cách nào, phát hiện sai sót gì
-
-## Prompt 2
-...
