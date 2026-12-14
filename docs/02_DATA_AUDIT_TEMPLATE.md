@@ -21,7 +21,7 @@ Mọi con số ở đây được sinh tự động bởi `notebooks/01_cleaning
 | Đơn vị thu thập | Korea Disease Control and Prevention Agency (KDCA, trước đây là KCDC) |
 | Chương trình | KNHANES chu kỳ V, năm thứ 3 (2012); phân hệ khám mắt do bác sĩ nhãn khoa thực hiện |
 | Thiết kế | Mẫu xác suất phân tầng nhiều giai đoạn theo cụm, 192 PSU/năm, khoảng 20 hộ mỗi PSU (Kweon và cs., 2014, doi:10.1093/ije/dyt228) |
-| Cách truy cập | Tải miễn phí từ cổng KNHANES của KDCA sau khi đăng ký tài khoản và đồng ý điều khoản sử dụng (xem `data/raw/README.md`) |
+| Cách truy cập | Tải miễn phí từ cổng KNHANES của KDCA sau khi đăng ký tài khoản và đồng ý điều khoản sử dụng (xem `data/README.md`) |
 | Giấy phép | Dữ liệu sử dụng công cộng (public-use), không phải CC-BY: chỉ dùng cho nghiên cứu/thống kê, cấm tái định danh, không phân phối lại tệp gốc, phải trích dẫn KNHANES/KDCA |
 | Ẩn danh hóa | Đã loại tên, số định danh, địa chỉ. Còn lại: `ID` (10 ký tự), `ID_fam`, mã PSU, tỉnh/thành (16), tuổi (trần 80) |
 | Mã nguồn tiền xử lý | `doc_du_lieu.py`, `sua_font_csv.py`, `lam_sach_du_lieu.py`, `chot_du_lieu_moi.py`, `tao_codebook.py` (của nhóm, mô tả trong báo cáo mục III). `[NHÓM: thêm 5 tệp .py này vào thư mục data/scripts/ nếu còn giữ]`. Notebook 01 có hàm `tai_tao_tu_sav()` tái hiện các bước này |

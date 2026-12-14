@@ -44,7 +44,7 @@ Chi tiết: [`docs/01_CLINICAL_QUESTION_TEMPLATE.md`](docs/01_CLINICAL_QUESTION_
 | Biến kết cục | `E_DES_dg` (được bác sĩ chẩn đoán), `E_DES_ds` (có triệu chứng), `khomat_cd_hoac_tc` (gộp), `khomat_4nhom` (4 kiểu hình) |
 | Biến độc lập | `sex`, `nhom_tuoi`, `edu`, `ho_incm`, `E_Q_SUN`, `E_PEO`, `E_Q_FAM` (+ `town_t`, `occp` trong phân tích độ nhạy) |
 | Từ điển dữ liệu | [`data/dictionary/DATA_DICTIONARY.md`](data/dictionary/DATA_DICTIONARY.md), `codebook_2012.xlsx` |
-| Cấp phép | Dữ liệu sử dụng công cộng của KDCA, đã ẩn danh; chỉ dùng cho nghiên cứu/thống kê, cấm tái định danh, phải trích dẫn nguồn KNHANES/KDCA. **Tệp `.sav` gốc không được phân phối lại** trong repo (xem [`data/raw/README.md`](data/raw/README.md)). Mã nguồn: giấy phép MIT ([`LICENSE`](LICENSE)) |
+| Cấp phép | Dữ liệu sử dụng công cộng của KDCA, đã ẩn danh; chỉ dùng cho nghiên cứu/thống kê, cấm tái định danh, phải trích dẫn nguồn KNHANES/KDCA. **Tệp `.sav` gốc không được phân phối lại** trong repo (xem [`data/README.md`](data/README.md)). Mã nguồn: giấy phép MIT ([`LICENSE`](LICENSE)) |
 
 ## 3. Quy trình làm việc (Workflow)
 
@@ -114,6 +114,13 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/05_subgroup_fairne
 Các notebook tự kiểm tra (`assert`) rằng: tên cột khớp từ điển dữ liệu, không có mã lạ, thiết kế có 25 tầng / 192 cụm / df = 167,
 và tỷ lệ + OR tái lập khớp với bảng nhóm đã nộp (`reports/tables/ban_goc_nhom/`). Nếu một `assert` lỗi, pipeline dừng lại.
 GitHub Actions (`.github/workflows/reproduce.yml`) chạy lại toàn bộ pipeline ở mỗi Pull Request.
+
+### Kiểm tra theo mẫu học phần
+
+```bash
+python run.py setup     # tạo .venv và cài requirements.txt (Python ≥ 3.12)
+python run.py check     # kiểm tra theo mốc trong project.yml; thêm M1..M4 để chọn mốc
+```
 
 ## 5. Giới hạn của nghiên cứu (Limitations)
 

@@ -8,4 +8,4 @@ venv/
 # Dữ liệu gốc KDCA: không phân phối lại
 data/raw/*.sav
 data/raw/*.sas7bdat
-!data/raw/README.md
+!data/raw/.gitkeep
