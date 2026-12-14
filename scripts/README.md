@@ -14,4 +14,4 @@ Chạy từ bất kỳ thư mục nào; đường dẫn tính theo thư mục g�
 | 4 | `phan_tich_co_trong_so.py` | `data/processed/du_lieu_kho_mat_phan_tich_2012.csv` | `reports/tables/ban_goc_nhom/ket_qua_*.csv` |
 | 5 | `bang_bieu_do_thi.py` | dữ liệu phân tích + `ket_qua_hoi_quy_2012.csv` | `reports/tables/ban_goc_nhom/` (bảng, Excel, hình PNG) |
 
-File `.sav` gốc của KDCA không đưa lên repo (xem `data/raw/README.md`): tự tải về và đặt vào `data/raw/`. Từ bước 2 trở đi chạy được ngay với dữ liệu có sẵn trong repo.
+File `.sav` gốc của KDCA không đưa lên repo (xem `data/README.md`): tự tải về và đặt vào `data/raw/`. Từ bước 2 trở đi chạy được ngay với dữ liệu có sẵn trong repo.
