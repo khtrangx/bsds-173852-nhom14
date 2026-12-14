@@ -9,7 +9,7 @@ Nhóm: Lê Quốc Khánh, Đào Khánh Trang · Dự án: Khô mắt KNHANES 201
 
 | Công cụ | Phiên bản / nơi dùng | Thời gian | Mục đích | Prompt log |
 |---|---|---|---|---|
-| Claude (Anthropic), mô hình Claude Opus 5.5 | Claude.ai (dự án "phương pháp thống kê") | 13/12/2026 | (a) Đối chiếu tài liệu nhóm với sổ tay học phần, liệt kê phần còn thiếu; (b) dựng cấu trúc repo 7 thư mục; (c) viết thư viện ước lượng mẫu phức hợp và 5 notebook; (d) chạy lại phân tích, đánh giá mô hình, kiểm tra công bằng; (e) tìm và xác minh tài liệu tham khảo; (f) soạn bản nháp docs 01–08, README, claims | `prompts/2026-12-13_claude_dung_repo.md` |
+| Claude (Anthropic), mô hình Claude Opus 5.5 | Claude.ai (dự án "phương pháp thống kê") | 13/12/2026 | (a) Đối chiếu tài liệu nhóm với sổ tay học phần, liệt kê phần còn thiếu; (b) dựng cấu trúc repo 7 thư mục; (c) viết thư viện ước lượng mẫu phức hợp `src/khomat/`; (d) chạy 5 notebook do nhóm viết để chạy lại phân tích, đánh giá mô hình, kiểm tra công bằng; (e) tìm và xác minh tài liệu tham khảo; (f) soạn bản nháp docs 01–08, README, claims | `prompts/PROMPT_LOG.md` |
 | Claude (làm slide tuần 8) | | | Thiết kế slide báo cáo tuần 8 | |
 | Gemini | | | Viết doc_du_lieu.py, sửa lỗi font CP949, viết báo cáo tổng hợp | |
 
@@ -18,9 +18,12 @@ Nhóm: Lê Quốc Khánh, Đào Khánh Trang · Dự án: Khô mắt KNHANES 201
 | Sản phẩm | Do người làm | AI hỗ trợ |
 |---|---|---|
 | Câu hỏi nghiên cứu, giả thuyết H1–H4, chọn biến | Nhóm (báo cáo tuần 8) | Claude viết lại theo biểu mẫu PECO, không đổi nội dung |
-| Làm sạch dữ liệu, codebook | Nhóm (5 script Python) | `[NHÓM KHAI nếu có dùng AI]`; Claude viết notebook 01 để **kiểm tra lại** |
-| Kết quả tỷ lệ và hồi quy MH1–MH3 | Nhóm tính trước | Claude viết mã tái lập độc lập; kết quả trùng khớp |
-| Lực kiểm định, độ nhạy S1–S4, MH4, đánh giá mô hình, công bằng | — | Claude đề xuất và viết mã; **nhóm cần đọc hiểu và chịu trách nhiệm diễn giải** |
+| Đọc, làm sạch, chốt dữ liệu, codebook, kiểm tra dữ liệu thô | Nhóm (8 script trong `scripts/`, dữ liệu sạch, từ điển biến, codebook, báo cáo kiểm tra biến) | `[NHÓM KHAI nếu có dùng AI]`; Claude chỉ sửa đường dẫn cho chạy trong repo và chạy thử |
+| Notebook 01 (làm sạch/kiểm tra) | Nhóm | Claude chạy lại để **kiểm tra** |
+| Phân tích có trọng số, bảng biểu và đồ thị gốc (`reports/tables/ban_goc_nhom/`) | Nhóm (`phan_tich_co_trong_so.py`, `bang_bieu_do_thi.py`) | Claude chỉ sửa đường dẫn và chạy thử |
+| Báo cáo tổng hợp (.docx), slide tuần 8 | Nhóm | `[NHÓM KHAI nếu có dùng AI, xem mục 1]`; Claude chỉ đưa vào repo |
+| Kết quả tỷ lệ và hồi quy MH1–MH3 | Nhóm tính trước; nhóm viết notebook 02–03 tái lập | Claude chạy notebook; kết quả trùng khớp |
+| Lực kiểm định, độ nhạy S1–S4, MH4, đánh giá mô hình, công bằng | Nhóm (notebook 03–05) | Claude chạy notebook; **nhóm chịu trách nhiệm diễn giải** |
 | Tổng quan y văn | Nhóm tìm hiểu | Claude tìm 11 tài liệu, xác minh metadata/DOI từ nguồn chính thức |
 | Văn bản docs 01–08, README | — | Claude soạn bản nháp; nhóm rà soát và sửa |
 
@@ -51,6 +54,6 @@ Kiểm chứng đã thực hiện (bởi chính quy trình, có bằng chứng):
 ## 5. Cam kết
 
 Nhóm cam kết: (1) mọi kết luận trong báo cáo đều có bằng chứng do mã nguồn sinh ra hoặc tài liệu đã kiểm chứng; (2) không có trích dẫn giả;
-(3) toàn bộ lịch sử prompt quan trọng được lưu trong `prompts/`.
+(3) toàn bộ lịch sử prompt quan trọng được lưu trong `prompts/PROMPT_LOG.md`.
 
 Chữ ký: Lê Quốc Khánh `[ ]` · Đào Khánh Trang `[ ]`
