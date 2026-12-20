@@ -1,7 +1,7 @@
 # v1.0.0: Bản phát hành cuối kỳ
 
 **Đề tài:** Hồi quy logistic đánh giá yếu tố nguy cơ và khoảng trống chẩn đoán Hội chứng khô mắt (KNHANES 2012)
-**Nhóm:** TV1, TV2 · **Ngày:** 13/12/2026
+**Nhóm:** TV1, TV2 (nhóm 14) · **Ngày:** 13/12/2026
 
 ## Nội dung
 - 5 notebook chạy tuần tự bằng `python run_all.py` (Python 3.13, seed 42), tái lập 100% tỷ lệ và OR đã báo cáo.

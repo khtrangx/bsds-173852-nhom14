@@ -2,8 +2,11 @@
 
 | Tệp / thư mục | Nội dung |
 |---|---|
-|Bao_cao_tong_hop.docx| Báo cáo tổng hợp của nhóm (bản giữa kỳ). **Cần sửa** các điểm trong `docs/02`, mục 4.5 trước bản cuối kỳ |
-| `BaoCao_HoiQuyLogistic_KhoMat.pptx` | Slide báo cáo tiến độ tuần 8 |
+| `final_report.md` | Báo cáo cuối kỳ (≤ 3.000 từ, 6 mục), nhóm tự viết |
+| `progress/M1.md` … `M4.md` | Báo cáo tiến độ từng mốc |
+| `slides/` | Slide thuyết trình cuối kỳ (PDF), xem `slides/README.md` |
+| `poster/` | Poster A1 dọc (`poster.pdf`), xem `poster/README.md` |
+| `Bao_cao_tong_hop.docx` | Báo cáo tổng hợp giữa kỳ của nhóm (bản cũ, chỉ để tham khảo) |
 | `CASE_STUDY.md` | Nghiên cứu tình huống cho khóa sau |
 | `tables/` | Mọi bảng do notebook sinh ra (tiền tố = số notebook). `tables/ban_goc_nhom/` là kết quả nhóm đã nộp trước đây, dùng để đối chiếu |
 | `figures/` | Hình 1–6 (PNG, 200 dpi) |

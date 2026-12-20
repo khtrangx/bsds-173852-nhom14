@@ -18,12 +18,10 @@ jobs:
           cache: pip
       - name: Cài thư viện
         run: pip install -r requirements.txt
-      - name: Chạy toàn bộ pipeline (01 -> 05)
+      - name: Chạy toàn bộ pipeline (01 -> 05) trên dữ liệu mô phỏng (dữ liệu KNHANES thật không có trên GitHub)
         run: python run_all.py
       - name: Lưu bảng và hình kết quả
         uses: actions/upload-artifact@v4
         with:
           name: ket-qua
-          path: |
-            reports/tables/
-            reports/figures/
+          path: reports/mo_phong/

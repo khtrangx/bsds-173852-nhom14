@@ -3,6 +3,8 @@
 > Phần dưới gồm (A) bài học rút ra từ quá trình kiểm toán và tái lập mà nhóm có thể dùng ngay, và (B) phần **nhóm bắt buộc tự viết** bằng trải nghiệm thật của mình.
 > Giảng viên chấm phần này dựa trên sự phản tư cá nhân; đừng để nguyên mẫu.
 
+> Tương ứng mẫu học phần: **Khó khăn và cách vượt qua** → mục A và B2; **Quyết định sẽ làm khác** → B2 mục 3; **Hướng phát triển** → mục C.
+
 ## A. Bài học kỹ thuật (đã ghi nhận trong dự án)
 
 | Thách thức | Cách xử lý | Bài học |
@@ -29,7 +31,7 @@
 Dự án của **Nhóm 14** được chia thành 3 nhóm đầu việc chuyên môn gắn với từng giai đoạn của pipeline khoa học dữ liệu y sinh, đảm bảo mỗi sản phẩm đầu ra đều có người chịu trách nhiệm chính và người đối chiếu chéo:
 * **Phụ trách Kiến trúc dữ liệu & Tiền xử lý (`data/`, `notebooks/` giai đoạn đầu):** Thực hiện kiểm toán 190 biến thô (`kiem_tra_du_lieu_tho.py`), giải mã tệp SPSS tiếng Hàn (`doc_du_lieu.py`, `sua_font_csv.py`), lọc đối tượng trưởng thành $\ge 19$ tuổi (`lam_sach_du_lieu.py`, `chot_du_lieu_moi.py`) và xuất bộ từ điển biến (`tao_codebook.py`).
 * **Phụ trách Phân tích thống kê mẫu phức hợp & Trực quan hóa (`notebooks/` giai đoạn sau, `reports/`):** Cài đặt thuật toán ước lượng tỷ lệ và hồi quy logistic đa biến có trọng số (`phan_tich_co_trong_so.py`), xuất hệ thống 5 bảng thống kê mô tả và 6 biểu đồ độ phân giải cao (`bang_bieu_do_thi.py`).
-* **Phụ trách Tài liệu khoa học mở & Kiểm chứng bằng chứng (`docs/`, `claims/`, `prompts/`):** Biên tập báo cáo tổng hợp (`Bao_Cao_Tong_Hop_KNHANES_2012.docx`), hoàn thiện 8 biểu mẫu thiết kế, lập Sổ đăng ký tuyên bố khoa học (`CLAIM_REGISTER.md`), ghi nhật ký prompt (`PROMPT_LOGS.md`) và rà soát tuân thủ đạo đức/ẩn danh hóa dữ liệu.
+* **Phụ trách Tài liệu khoa học mở & Kiểm chứng bằng chứng (`docs/`, `claims/`, `prompts/`):** Biên tập báo cáo tổng hợp (`Bao_Cao_Tong_Hop_KNHANES_2012.docx`), hoàn thiện 8 biểu mẫu thiết kế, lập Sổ đăng ký tuyên bố khoa học (`CLAIM_REGISTER.md`), ghi nhật ký prompt (`prompts/PROMPT_LOG.md`) và rà soát tuân thủ đạo đức/ẩn danh hóa dữ liệu.
 
 #### 2. Cách sử dụng Issues, Pull Requests (PR) và Quy trình Review
 * **Quản lý công việc qua GitHub Issues:** Các đầu việc lớn được tách thành từng Issue cụ thể theo tiến độ (thiết lập cấu trúc 7 thư mục chuẩn; kiểm toán mã đặc biệt `8/9` trên `hn12_eye.sav`; chạy mô hình hồi quy có trọng số; hoàn thiện bộ biểu mẫu `docs/` và `CLAIM_REGISTER.md`) để theo dõi trạng thái từ lúc mở đến khi đóng gói hoàn tất.
@@ -51,7 +53,7 @@ Dự án của **Nhóm 14** được chia thành 3 nhóm đầu việc chuyên m
 * **AI đã hỗ trợ những gì:** Gợi ý mã nguồn Python đọc tệp SPSS (`pyreadstat`) và xử lý lỗi font tiếng Hàn (`CP949` sang `UTF-8-SIG`); hỗ trợ cài đặt công thức ước lượng mẫu phức hợp (tuyến tính hóa Taylor theo `wt_itvex`, `kstrata`, `psu`), tự động hóa kiểm toán 190 biến thô và chuẩn hóa định dạng tài liệu Markdown.
 * **Những điểm AI sai sót / hạn chế:** (1) Gợi ý thay thế hàng loạt mã `8, 9` sang `NaN` ở bản nháp đầu có nguy cơ xóa nhầm mã thật của biến tỉnh/thành (`region`) hoặc tuổi (`age`); (2) Đề xuất đặt tên file và thứ tự thực thi ban đầu chưa khớp với tên script thực tế của nhóm, chưa đặt `phan_tich_co_trong_so.py` chạy trước `bang_bieu_do_thi.py` để tạo sẵn dữ liệu vẽ biểu đồ Forest plot.
 * **Cách nhóm kiểm chứng:** Đối chiếu thủ công toàn bộ nhãn và mã biến với từ điển KNHANES (`codebook_2012.xlsx`), bổ sung danh sách bảo vệ `BO_QUA_MA` trong `kiem_tra_du_lieu_tho.py`, chạy thực tế toàn bộ 8 script Python trên máy cục bộ để đối chiếu chéo số liệu đầu ra, đồng thời chủ động loại biến khám mắt gần nhất (`E_Q_EX`) khỏi mô hình nhằm tránh thiên lệch đảo ngược nhân quả.
-* **Tài liệu chi tiết:** Xem tuyên bố minh bạch tại [`docs/AI_USAGE_DECLARATION.md`](./AI_USAGE_DECLARATION.md) và lịch sử câu lệnh tại [`prompts/PROMPT_LOGS.md`](../prompts/PROMPT_LOGS.md).
+* **Tài liệu chi tiết:** Xem tuyên bố minh bạch tại [`docs/AI_USAGE_DECLARATION.md`](./AI_USAGE_DECLARATION.md) và lịch sử câu lệnh tại [`prompts/PROMPT_LOG.md`](../prompts/PROMPT_LOG.md).
 
 ## C. Hướng phát triển tiếp theo
 

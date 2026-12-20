@@ -1,0 +1,15 @@
+# Thông tin dự án. Không ghi họ tên, mã số sinh viên hay email ở đây.
+title: "Ứng dụng hồi quy logistic đánh giá yếu tố nguy cơ và khoảng trống chẩn đoán Hội chứng khô mắt (KNHANES 2012)"
+milestone: M4            # mốc đang làm: M1, M2, M3, M4
+members:
+  - id: TV1
+    github: "quockhanh06"
+  - id: TV2
+    github: "khtrangx"
+chapters: []             # chương giáo trình liên quan, ví dụ [3]
+data_type: restricted    # synthetic | open | restricted
+sharing: private         # private | public
+datasets:
+  - data/processed/du_lieu_kho_mat_sach_2012.csv
+  - data/processed/du_lieu_kho_mat_phan_tich_2012.csv
+  - data/processed/du_lieu_mo_hinh_2012.csv
