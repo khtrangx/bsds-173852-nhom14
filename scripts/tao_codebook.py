@@ -7,7 +7,7 @@ import pandas as pd
 
 GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # thư mục gốc repo
 THU_MUC = os.path.join(GOC, "data", "dictionary")  # nơi lưu codebook
-FILE_VAO = sys.argv[1] if len(sys.argv) > 1 else os.path.join(GOC, "data", "processed", "du_lieu_kho_mat_phan_tich_2012.csv")
+FILE_VAO = sys.argv[1] if len(sys.argv) > 1 else os.path.join(GOC, "data", "raw", "du_lieu_kho_mat_phan_tich_2012.csv")
 COT_TRONG_SO = "wt_itvex"
 
 # =====================================================================

@@ -1,84 +1,28 @@
 file,column,description,type,unit,valid_range
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,ID,Mã định danh cá nhân,chuỗi,,
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,ID_fam,Mã định danh hộ gia đình,chuỗi,,
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,region,Tỉnh/thành phố nơi sinh sống (16 đơn vị),phân loại,,1 = Seoul; 2 = Busan; 3 = Daegu; 4 = Incheon; 5 = Gwangju; 6 = Daejeon; 7 = Ulsan; 8 = Gyeonggi; 9 = Gangwon; 10 = Chungbuk; 11 = Chungnam; 12 = Jeonbuk; 13 = Jeonnam; 14 = Gyeongbuk; 15 = Gyeongnam; 16 = Jeju
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,town_t,Khu vực cư trú,phân loại,,"1 = Dong (phường, đô thị); 2 = Eup/Myeon (thị trấn/xã, nông thôn)"
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,sex,Giới tính,phân loại,,1 = Nam; 2 = Nữ
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,age,Tuổi tính theo năm,số,tuổi,19.0–80.0
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,incm,Nhóm thu nhập cá nhân (tứ phân vị),phân loại,,1 = Thấp; 2 = Trung bình thấp; 3 = Trung bình cao; 4 = Cao
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,ho_incm,Nhóm thu nhập hộ gia đình (tứ phân vị),phân loại,,1 = Thấp; 2 = Trung bình thấp; 3 = Trung bình cao; 4 = Cao
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,edu,Trình độ học vấn (phân loại lại),phân loại,,1 = Tiểu học trở xuống; 2 = Trung học cơ sở; 3 = Trung học phổ thông; 4 = Đại học trở lên
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,occp,Nhóm nghề nghiệp / tình trạng việc làm,phân loại,,"1 = Quản lý, chuyên gia và nhân viên liên quan; 2 = Nhân viên văn phòng; 3 = Dịch vụ và bán hàng; 4 = Nông, lâm, ngư nghiệp lành nghề; 5 = Thợ thủ công, vận hành máy và lắp ráp; 6 = Lao động giản đơn; 7 = Không có việc làm (nội trợ, sinh viên...)"
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,kstrata,Tầng ước lượng phương sai,số,,501.0–525.0
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,psu,"Mã khu điều tra (cụm chọn mẫu sơ cấp, PSU)",chuỗi,,
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,wt_itvex,Trọng số khảo sát sức khỏe + khám sức khỏe,số,,75.66–45812.38
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,E_Q_EX,Thời điểm khám mắt gần nhất,phân loại,,1 = Trong vòng 1 tháng; 2 = Hơn 1 tháng đến 1 năm; 3 = Hơn 1 năm đến 3 năm; 4 = Từ 3 năm trở lên; 5 = Chưa bao giờ
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,E_Q_SUN,Thời gian tiếp xúc ánh nắng trung bình mỗi ngày,phân loại,,1 = Dưới 2 giờ; 2 = 2 đến dưới 5 giờ; 3 = Từ 5 giờ trở lên
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,E_Q_FAM,Gia đình có người mắc bệnh về mắt,nhị phân,,1 = Có; 0 = Không
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,E_PEO,Từng được phẫu thuật mắt,nhị phân,,1 = Có; 0 = Không
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,E_DES_dg,Khô mắt: được bác sĩ chẩn đoán,nhị phân,,1 = Có; 0 = Không
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,E_DES_ds,Khô mắt: có trải qua triệu chứng,nhị phân,,1 = Có; 0 = Không
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,E_VS_MYO,Cận thị (biến do KNHANES tạo),nhị phân,,0 = Không; 1 = Có
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,E_VS_HYPER,Viễn thị (biến do KNHANES tạo),nhị phân,,0 = Không; 1 = Có
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,E_VS_AST,Loạn thị (biến do KNHANES tạo),nhị phân,,0 = Không; 1 = Có
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,E_VS_TY,Đục thủy tinh thể (biến do KNHANES tạo),nhị phân,,0 = Không; 1 = Có
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,khomat_cd_hoac_tc,Khô mắt gộp: được chẩn đoán HOẶC có triệu chứng,nhị phân,,0 = Không (cả chẩn đoán và triệu chứng đều không); 1 = Có (chẩn đoán hoặc triệu chứng)
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,khomat_4nhom,Khô mắt chia 4 nhóm,phân loại,,0 = Không; 1 = Chỉ có triệu chứng; 2 = Chỉ được chẩn đoán; 3 = Cả chẩn đoán và triệu chứng
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,nhom_tuoi,Nhóm tuổi (mã số),phân loại,,1 = 19-29; 2 = 30-39; 3 = 40-49; 4 = 50-59; 5 = 60-69; 6 = 70 trở lên
-data/processed/du_lieu_kho_mat_phan_tich_2012.csv,nhom_tuoi_nhan,"Nhóm tuổi (nhãn chữ), cùng nội dung với nhom_tuoi",chuỗi,,19-29 = 19-29; 30-39 = 30-39; 40-49 = 40-49; 50-59 = 50-59; 60-69 = 60-69; 70+ = 70 trở lên
-data/processed/du_lieu_kho_mat_sach_2012.csv,ID,Mã định danh cá nhân,chuỗi,,
-data/processed/du_lieu_kho_mat_sach_2012.csv,ID_fam,Mã định danh hộ gia đình,chuỗi,,
-data/processed/du_lieu_kho_mat_sach_2012.csv,year,Năm khảo sát (조사년도),số,,2012
-data/processed/du_lieu_kho_mat_sach_2012.csv,region,Tỉnh/thành phố nơi sinh sống (16 đơn vị),phân loại,,1 = Seoul; 2 = Busan; 3 = Daegu; 4 = Incheon; 5 = Gwangju; 6 = Daejeon; 7 = Ulsan; 8 = Gyeonggi; 9 = Gangwon; 10 = Chungbuk; 11 = Chungnam; 12 = Jeonbuk; 13 = Jeonnam; 14 = Gyeongbuk; 15 = Gyeongnam; 16 = Jeju
-data/processed/du_lieu_kho_mat_sach_2012.csv,town_t,Khu vực cư trú,phân loại,,"1 = Dong (phường, đô thị); 2 = Eup/Myeon (thị trấn/xã, nông thôn)"
-data/processed/du_lieu_kho_mat_sach_2012.csv,sex,Giới tính,phân loại,,1 = Nam; 2 = Nữ
-data/processed/du_lieu_kho_mat_sach_2012.csv,age,Tuổi tính theo năm,số,tuổi,19.0–80.0
-data/processed/du_lieu_kho_mat_sach_2012.csv,incm,Nhóm thu nhập cá nhân (tứ phân vị),phân loại,,1 = Thấp; 2 = Trung bình thấp; 3 = Trung bình cao; 4 = Cao
-data/processed/du_lieu_kho_mat_sach_2012.csv,ho_incm,Nhóm thu nhập hộ gia đình (tứ phân vị),phân loại,,1 = Thấp; 2 = Trung bình thấp; 3 = Trung bình cao; 4 = Cao
-data/processed/du_lieu_kho_mat_sach_2012.csv,edu,Trình độ học vấn (phân loại lại),phân loại,,1 = Tiểu học trở xuống; 2 = Trung học cơ sở; 3 = Trung học phổ thông; 4 = Đại học trở lên
-data/processed/du_lieu_kho_mat_sach_2012.csv,occp,Nhóm nghề nghiệp / tình trạng việc làm,phân loại,,"1 = Quản lý, chuyên gia và nhân viên liên quan; 2 = Nhân viên văn phòng; 3 = Dịch vụ và bán hàng; 4 = Nông, lâm, ngư nghiệp lành nghề; 5 = Thợ thủ công, vận hành máy và lắp ráp; 6 = Lao động giản đơn; 7 = Không có việc làm (nội trợ, sinh viên...)"
-data/processed/du_lieu_kho_mat_sach_2012.csv,kstrata,Tầng ước lượng phương sai,số,,501.0–525.0
-data/processed/du_lieu_kho_mat_sach_2012.csv,psu,"Mã khu điều tra (cụm chọn mẫu sơ cấp, PSU)",chuỗi,,
-data/processed/du_lieu_kho_mat_sach_2012.csv,wt_itvex,Trọng số khảo sát sức khỏe + khám sức khỏe,số,,75.66–45812.38
-data/processed/du_lieu_kho_mat_sach_2012.csv,E_ex,"Có tham gia phỏng vấn và khám mắt (nhãn gốc: 안검사 설문 및 검진여부)",phân loại,,theo mã KNHANES
-data/processed/du_lieu_kho_mat_sach_2012.csv,E_Q_EX,Thời điểm khám mắt gần nhất,phân loại,,1 = Trong vòng 1 tháng; 2 = Hơn 1 tháng đến 1 năm; 3 = Hơn 1 năm đến 3 năm; 4 = Từ 3 năm trở lên; 5 = Chưa bao giờ
-data/processed/du_lieu_kho_mat_sach_2012.csv,E_Q_SUN,Thời gian tiếp xúc ánh nắng trung bình mỗi ngày,phân loại,,1 = Dưới 2 giờ; 2 = 2 đến dưới 5 giờ; 3 = Từ 5 giờ trở lên
-data/processed/du_lieu_kho_mat_sach_2012.csv,E_Q_FAM,Gia đình có người mắc bệnh về mắt,nhị phân,,1 = Có; 0 = Không
-data/processed/du_lieu_kho_mat_sach_2012.csv,E_Q_EXC,Khám mắt trong 1 năm qua, câu hỏi 5 (nhãn gốc: 설문5:1년간 안과검사 여부); bị bỏ khi chốt dữ liệu vì rỗng,phân loại,,theo mã KNHANES
-data/processed/du_lieu_kho_mat_sach_2012.csv,E_PEO,Từng được phẫu thuật mắt,nhị phân,,1 = Có; 0 = Không
-data/processed/du_lieu_kho_mat_sach_2012.csv,E_DES_dg,Khô mắt: được bác sĩ chẩn đoán,nhị phân,,1 = Có; 0 = Không
-data/processed/du_lieu_kho_mat_sach_2012.csv,E_DES_ds,Khô mắt: có trải qua triệu chứng,nhị phân,,1 = Có; 0 = Không
-data/processed/du_lieu_kho_mat_sach_2012.csv,E_VS_MYO,Cận thị (biến do KNHANES tạo),nhị phân,,0 = Không; 1 = Có
-data/processed/du_lieu_kho_mat_sach_2012.csv,E_VS_HYPER,Viễn thị (biến do KNHANES tạo),nhị phân,,0 = Không; 1 = Có
-data/processed/du_lieu_kho_mat_sach_2012.csv,E_VS_AST,Loạn thị (biến do KNHANES tạo),nhị phân,,0 = Không; 1 = Có
-data/processed/du_lieu_kho_mat_sach_2012.csv,E_VS_TY,Đục thủy tinh thể (biến do KNHANES tạo),nhị phân,,0 = Không; 1 = Có
-data/processed/du_lieu_mo_hinh_2012.csv,ID,Mã định danh cá nhân,chuỗi,,
-data/processed/du_lieu_mo_hinh_2012.csv,ID_fam,Mã định danh hộ gia đình,chuỗi,,
-data/processed/du_lieu_mo_hinh_2012.csv,region,Tỉnh/thành phố nơi sinh sống (16 đơn vị),phân loại,,1 = Seoul; 2 = Busan; 3 = Daegu; 4 = Incheon; 5 = Gwangju; 6 = Daejeon; 7 = Ulsan; 8 = Gyeonggi; 9 = Gangwon; 10 = Chungbuk; 11 = Chungnam; 12 = Jeonbuk; 13 = Jeonnam; 14 = Gyeongbuk; 15 = Gyeongnam; 16 = Jeju
-data/processed/du_lieu_mo_hinh_2012.csv,town_t,Khu vực cư trú,phân loại,,"1 = Dong (phường, đô thị); 2 = Eup/Myeon (thị trấn/xã, nông thôn)"
-data/processed/du_lieu_mo_hinh_2012.csv,sex,Giới tính,phân loại,,1 = Nam; 2 = Nữ
-data/processed/du_lieu_mo_hinh_2012.csv,age,Tuổi tính theo năm,số,tuổi,19.0–80.0
-data/processed/du_lieu_mo_hinh_2012.csv,incm,Nhóm thu nhập cá nhân (tứ phân vị),phân loại,,1 = Thấp; 2 = Trung bình thấp; 3 = Trung bình cao; 4 = Cao
-data/processed/du_lieu_mo_hinh_2012.csv,ho_incm,Nhóm thu nhập hộ gia đình (tứ phân vị),phân loại,,1 = Thấp; 2 = Trung bình thấp; 3 = Trung bình cao; 4 = Cao
-data/processed/du_lieu_mo_hinh_2012.csv,edu,Trình độ học vấn (phân loại lại),phân loại,,1 = Tiểu học trở xuống; 2 = Trung học cơ sở; 3 = Trung học phổ thông; 4 = Đại học trở lên
-data/processed/du_lieu_mo_hinh_2012.csv,occp,Nhóm nghề nghiệp / tình trạng việc làm,phân loại,,"1 = Quản lý, chuyên gia và nhân viên liên quan; 2 = Nhân viên văn phòng; 3 = Dịch vụ và bán hàng; 4 = Nông, lâm, ngư nghiệp lành nghề; 5 = Thợ thủ công, vận hành máy và lắp ráp; 6 = Lao động giản đơn; 7 = Không có việc làm (nội trợ, sinh viên...)"
-data/processed/du_lieu_mo_hinh_2012.csv,kstrata,Tầng ước lượng phương sai,số,,501.0–525.0
-data/processed/du_lieu_mo_hinh_2012.csv,psu,"Mã khu điều tra (cụm chọn mẫu sơ cấp, PSU)",chuỗi,,
-data/processed/du_lieu_mo_hinh_2012.csv,wt_itvex,Trọng số khảo sát sức khỏe + khám sức khỏe,số,,75.66–45812.38
-data/processed/du_lieu_mo_hinh_2012.csv,E_Q_EX,Thời điểm khám mắt gần nhất,phân loại,,1 = Trong vòng 1 tháng; 2 = Hơn 1 tháng đến 1 năm; 3 = Hơn 1 năm đến 3 năm; 4 = Từ 3 năm trở lên; 5 = Chưa bao giờ
-data/processed/du_lieu_mo_hinh_2012.csv,E_Q_SUN,Thời gian tiếp xúc ánh nắng trung bình mỗi ngày,phân loại,,1 = Dưới 2 giờ; 2 = 2 đến dưới 5 giờ; 3 = Từ 5 giờ trở lên
-data/processed/du_lieu_mo_hinh_2012.csv,E_Q_FAM,Gia đình có người mắc bệnh về mắt,nhị phân,,1 = Có; 0 = Không
-data/processed/du_lieu_mo_hinh_2012.csv,E_PEO,Từng được phẫu thuật mắt,nhị phân,,1 = Có; 0 = Không
-data/processed/du_lieu_mo_hinh_2012.csv,E_DES_dg,Khô mắt: được bác sĩ chẩn đoán,nhị phân,,1 = Có; 0 = Không
-data/processed/du_lieu_mo_hinh_2012.csv,E_DES_ds,Khô mắt: có trải qua triệu chứng,nhị phân,,1 = Có; 0 = Không
-data/processed/du_lieu_mo_hinh_2012.csv,E_VS_MYO,Cận thị (biến do KNHANES tạo),nhị phân,,0 = Không; 1 = Có
-data/processed/du_lieu_mo_hinh_2012.csv,E_VS_HYPER,Viễn thị (biến do KNHANES tạo),nhị phân,,0 = Không; 1 = Có
-data/processed/du_lieu_mo_hinh_2012.csv,E_VS_AST,Loạn thị (biến do KNHANES tạo),nhị phân,,0 = Không; 1 = Có
-data/processed/du_lieu_mo_hinh_2012.csv,E_VS_TY,Đục thủy tinh thể (biến do KNHANES tạo),nhị phân,,0 = Không; 1 = Có
-data/processed/du_lieu_mo_hinh_2012.csv,khomat_cd_hoac_tc,Khô mắt gộp: được chẩn đoán HOẶC có triệu chứng,nhị phân,,0 = Không (cả chẩn đoán và triệu chứng đều không); 1 = Có (chẩn đoán hoặc triệu chứng)
-data/processed/du_lieu_mo_hinh_2012.csv,khomat_4nhom,Khô mắt chia 4 nhóm,phân loại,,0 = Không; 1 = Chỉ có triệu chứng; 2 = Chỉ được chẩn đoán; 3 = Cả chẩn đoán và triệu chứng
-data/processed/du_lieu_mo_hinh_2012.csv,nhom_tuoi,Nhóm tuổi (mã số),phân loại,,1 = 19-29; 2 = 30-39; 3 = 40-49; 4 = 50-59; 5 = 60-69; 6 = 70 trở lên
-data/processed/du_lieu_mo_hinh_2012.csv,nhom_tuoi_nhan,"Nhóm tuổi (nhãn chữ), cùng nội dung với nhom_tuoi",chuỗi,,19-29 = 19-29; 30-39 = 30-39; 40-49 = 40-49; 50-59 = 50-59; 60-69 = 60-69; 70+ = 70 trở lên
-data/processed/du_lieu_mo_hinh_2012.csv,cc_E_DES_dg,Cờ complete-case cho mô hình với kết cục E_DES_dg (1 = đủ dữ liệu cho mô hình đa biến),nhị phân,,"0, 1"
-data/processed/du_lieu_mo_hinh_2012.csv,cc_E_DES_ds,Cờ complete-case cho mô hình với kết cục E_DES_ds (1 = đủ dữ liệu cho mô hình đa biến),nhị phân,,"0, 1"
-data/processed/du_lieu_mo_hinh_2012.csv,cc_khomat_cd_hoac_tc,Cờ complete-case cho mô hình với kết cục khomat_cd_hoac_tc (1 = đủ dữ liệu cho mô hình đa biến),nhị phân,,"0, 1"
+data/processed/du_lieu_mo_phong_2012.csv,ID,Mã cá nhân GIẢ (mô phỏng) = ID_fam + 2 chữ số; dữ liệu thật dùng mã KNHANES,chuỗi,,
+data/processed/du_lieu_mo_phong_2012.csv,ID_fam,Mã hộ GIẢ (mô phỏng) = psu + 4 chữ số,chuỗi,,
+data/processed/du_lieu_mo_phong_2012.csv,region,Tỉnh/thành phố nơi sinh sống (16 đơn vị),phân loại,,1 = Seoul; 2 = Busan; 3 = Daegu; 4 = Incheon; 5 = Gwangju; 6 = Daejeon; 7 = Ulsan; 8 = Gyeonggi; 9 = Gangwon; 10 = Chungbuk; 11 = Chungnam; 12 = Jeonbuk; 13 = Jeonnam; 14 = Gyeongbuk; 15 = Gyeongnam; 16 = Jeju
+data/processed/du_lieu_mo_phong_2012.csv,town_t,Khu vực cư trú,phân loại,,"1 = Dong (phường, đô thị); 2 = Eup/Myeon (thị trấn/xã, nông thôn)"
+data/processed/du_lieu_mo_phong_2012.csv,sex,Giới tính,phân loại,,1 = Nam; 2 = Nữ
+data/processed/du_lieu_mo_phong_2012.csv,age,Tuổi tính theo năm,số,tuổi,19.0–80.0
+data/processed/du_lieu_mo_phong_2012.csv,incm,Nhóm thu nhập cá nhân (tứ phân vị),phân loại,,1 = Thấp; 2 = Trung bình thấp; 3 = Trung bình cao; 4 = Cao
+data/processed/du_lieu_mo_phong_2012.csv,ho_incm,Nhóm thu nhập hộ gia đình (tứ phân vị),phân loại,,1 = Thấp; 2 = Trung bình thấp; 3 = Trung bình cao; 4 = Cao
+data/processed/du_lieu_mo_phong_2012.csv,edu,Trình độ học vấn (phân loại lại),phân loại,,1 = Tiểu học trở xuống; 2 = Trung học cơ sở; 3 = Trung học phổ thông; 4 = Đại học trở lên
+data/processed/du_lieu_mo_phong_2012.csv,occp,Nhóm nghề nghiệp / tình trạng việc làm,phân loại,,"1 = Quản lý, chuyên gia và nhân viên liên quan; 2 = Nhân viên văn phòng; 3 = Dịch vụ và bán hàng; 4 = Nông, lâm, ngư nghiệp lành nghề; 5 = Thợ thủ công, vận hành máy và lắp ráp; 6 = Lao động giản đơn; 7 = Không có việc làm (nội trợ, sinh viên...)"
+data/processed/du_lieu_mo_phong_2012.csv,kstrata,Tầng ước lượng phương sai,số,,501.0–525.0
+data/processed/du_lieu_mo_phong_2012.csv,psu,"Mã cụm chọn mẫu sơ cấp GIẢ (M001–M192), giữ đúng số cụm mỗi tầng của KNHANES 2012",chuỗi,,
+data/processed/du_lieu_mo_phong_2012.csv,wt_itvex,Trọng số khảo sát sức khỏe + khám sức khỏe,số,,75.66–45812.38
+data/processed/du_lieu_mo_phong_2012.csv,E_Q_EX,Thời điểm khám mắt gần nhất,phân loại,,1 = Trong vòng 1 tháng; 2 = Hơn 1 tháng đến 1 năm; 3 = Hơn 1 năm đến 3 năm; 4 = Từ 3 năm trở lên; 5 = Chưa bao giờ
+data/processed/du_lieu_mo_phong_2012.csv,E_Q_SUN,Thời gian tiếp xúc ánh nắng trung bình mỗi ngày,phân loại,,1 = Dưới 2 giờ; 2 = 2 đến dưới 5 giờ; 3 = Từ 5 giờ trở lên
+data/processed/du_lieu_mo_phong_2012.csv,E_Q_FAM,Gia đình có người mắc bệnh về mắt,nhị phân,,1 = Có; 0 = Không
+data/processed/du_lieu_mo_phong_2012.csv,E_PEO,Từng được phẫu thuật mắt,nhị phân,,1 = Có; 0 = Không
+data/processed/du_lieu_mo_phong_2012.csv,E_DES_dg,Khô mắt: được bác sĩ chẩn đoán,nhị phân,,1 = Có; 0 = Không
+data/processed/du_lieu_mo_phong_2012.csv,E_DES_ds,Khô mắt: có trải qua triệu chứng,nhị phân,,1 = Có; 0 = Không
+data/processed/du_lieu_mo_phong_2012.csv,E_VS_MYO,Cận thị (biến do KNHANES tạo),nhị phân,,0 = Không; 1 = Có
+data/processed/du_lieu_mo_phong_2012.csv,E_VS_HYPER,Viễn thị (biến do KNHANES tạo),nhị phân,,0 = Không; 1 = Có
+data/processed/du_lieu_mo_phong_2012.csv,E_VS_AST,Loạn thị (biến do KNHANES tạo),nhị phân,,0 = Không; 1 = Có
+data/processed/du_lieu_mo_phong_2012.csv,E_VS_TY,Đục thủy tinh thể (biến do KNHANES tạo),nhị phân,,0 = Không; 1 = Có
+data/processed/du_lieu_mo_phong_2012.csv,khomat_cd_hoac_tc,Khô mắt gộp: được chẩn đoán HOẶC có triệu chứng,nhị phân,,0 = Không (cả chẩn đoán và triệu chứng đều không); 1 = Có (chẩn đoán hoặc triệu chứng)
+data/processed/du_lieu_mo_phong_2012.csv,khomat_4nhom,Khô mắt chia 4 nhóm,phân loại,,0 = Không; 1 = Chỉ có triệu chứng; 2 = Chỉ được chẩn đoán; 3 = Cả chẩn đoán và triệu chứng
+data/processed/du_lieu_mo_phong_2012.csv,nhom_tuoi,Nhóm tuổi (mã số),phân loại,,1 = 19-29; 2 = 30-39; 3 = 40-49; 4 = 50-59; 5 = 60-69; 6 = 70 trở lên
+data/processed/du_lieu_mo_phong_2012.csv,nhom_tuoi_nhan,"Nhóm tuổi (nhãn chữ), cùng nội dung với nhom_tuoi",chuỗi,,19-29 = 19-29; 30-39 = 30-39; 40-49 = 40-49; 50-59 = 50-59; 60-69 = 60-69; 70+ = 70 trở lên

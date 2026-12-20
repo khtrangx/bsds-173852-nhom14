@@ -18,7 +18,7 @@ except ImportError:
     stats = None
 
 GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # thư mục gốc repo
-FILE_VAO = os.path.join(GOC, "data", "processed", "du_lieu_kho_mat_phan_tich_2012.csv")
+FILE_VAO = os.path.join(GOC, "data", "raw", "du_lieu_kho_mat_phan_tich_2012.csv")
 FILE_HOI_QUY = os.path.join(GOC, "reports", "tables", "ban_goc_nhom", "ket_qua_hoi_quy_2012.csv")
 THU_MUC_RA = os.path.join(GOC, "reports", "tables", "ban_goc_nhom")
 os.makedirs(THU_MUC_RA, exist_ok=True)

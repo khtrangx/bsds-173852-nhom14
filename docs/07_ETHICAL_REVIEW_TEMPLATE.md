@@ -1,5 +1,17 @@
 # 07. Đánh giá đạo đức nghiên cứu (Ethical Review)
 
+## Phần A. Sàng lọc
+
+| Câu hỏi của mẫu | Trả lời |
+|---|---|
+| Có dữ liệu về người không | Có. Dữ liệu khảo sát và khám mắt cấp cá nhân của 7.444 người (KNHANES V-3, 2012), nhóm dùng 5.990 người ≥ 19 tuổi |
+| Quyền sử dụng và chấp thuận | KDCA thu thập có chấp thuận của người tham gia và phê duyệt đạo đức của KDCA. Nhóm tải dữ liệu sau khi đăng ký và đồng ý điều khoản sử dụng của KDCA (chỉ dùng cho nghiên cứu/học tập, không tái định danh, không phân phối lại). Đây là phân tích thứ cấp phục vụ học phần, không cần hội đồng đạo đức riêng |
+| Nguy cơ định danh | Không có tên, số định danh công dân, địa chỉ. Còn `ID`, `ID_fam` (mã giả danh của KDCA), `psu`, tỉnh/thành, tuổi (trần 80), nghề. Kết hợp các biến này có nguy cơ tái định danh thấp nhưng khác 0. Cách xử lý: **không đưa dữ liệu cấp cá nhân lên GitHub** (chỉ ở `data/raw/` trên máy nhóm), chỉ công bố bảng tổng hợp |
+
+## Phần B. Đánh giá đầy đủ
+
+Tương ứng mẫu: **Riêng tư và bảo mật** → mục 1; **Công bằng và sai lệch** → mục 2; **An toàn khi triển khai** → mục 3.
+
 ## 1. Quyền riêng tư & Bảo mật (Privacy)
 
 | Mục | Đánh giá |
@@ -10,7 +22,8 @@
 | Định danh còn lại | `ID`, `ID_fam` (mã giả danh của KDCA), `psu`. Dùng để ghép dữ liệu KNHANES khác; không thể tự nó định danh người. Nguy cơ tái định danh thấp nhưng không bằng 0 khi kết hợp tuổi + giới + tỉnh + nghề |
 | Biện pháp trong repo | Không phân phối lại tệp `.sav` gốc (`.gitignore`); không ghép thêm nguồn ngoài; không công bố bảng có ô < 5 người theo tỉnh; không có API key trong mã |
 | GDPR / luật Hàn Quốc | Dữ liệu thuộc Hàn Quốc (Personal Information Protection Act); repo tuân thủ điều khoản sử dụng của KDCA: chỉ dùng cho nghiên cứu, không tái định danh, trích dẫn nguồn |
-| **Rủi ro cần nhóm quyết định** | Tệp `du_lieu_kho_mat_phan_tich_2012.csv` là dữ liệu vi mô dẫn xuất từ KNHANES (còn ID). Nếu repo **công khai**, nên (a) để repo riêng tư và mời giảng viên, hoặc (b) xóa cột `ID`, `ID_fam` trước khi push, hoặc (c) không commit tệp dữ liệu, chỉ hướng dẫn tải. Mặc định trong gói này: dữ liệu có trong repo, **khuyến nghị repo riêng tư** |
+| Dữ liệu trên GitHub | Repo **private**, chỉ mời giảng viên. Không có tệp `.sav` hay tệp CSV cấp cá nhân nào trong repo (`data/raw/` bị chặn trong `.gitignore`). Để người chấm chạy lại mã, repo dùng dữ liệu **mô phỏng** `data/processed/du_lieu_mo_phong_2012.csv` sinh từ tham số tổng hợp, không chứa người thật. Họ tên, MSSV của nhóm không có trên repo (dùng mã TV1, TV2) |
+| Dữ liệu đưa vào công cụ AI | Tệp CSV cấp cá nhân dẫn xuất từ KNHANES (không có tên, còn mã `ID` của KDCA) đã được tải lên Claude (13/12 và 20/12/2026) để chạy lại notebook và kiểm tra pipeline. Mẫu học phần yêu cầu không đưa dữ liệu hạn chế truy cập vào công cụ AI, nên nhóm khai báo việc này trong `docs/AI_USAGE_DECLARATION.md` mục 4 và không tải dữ liệu cấp cá nhân lên công cụ AI nữa |
 
 ## 2. Công bằng & Thiên kiến (Fairness & Bias)
 
@@ -26,6 +39,8 @@ Nguồn: `notebooks/05_subgroup_fairness.ipynb`, `reports/tables/05_hieu_nang_th
 | Thành thị | 0,66 (0,64–0,68) | 1,03 | 0,71 | 0,53 |
 | Nông thôn | 0,66 (0,60–0,72) | **0,85** (0,70–1,04) | 0,70 | 0,55 |
 | Thu nhập thấp / cao | 0,65 / 0,63 | 1,00 / 1,00 | 0,78 / 0,65 | 0,44 / 0,54 |
+
+**Giới hạn cỡ mẫu phân nhóm**: nhóm nhỏ nhất (nông thôn, 70+) vẫn có vài trăm người nhưng KTC của AUROC rộng; không kết luận công bằng cho phân nhóm nhỏ hơn (ví dụ tỉnh × giới).
 
 **Phát hiện**
 

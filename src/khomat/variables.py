@@ -1,11 +1,34 @@
 """Định nghĩa biến, nhãn và ma trận thiết kế cho mô hình (được khóa trong docs/05_STATISTICAL_ANALYSIS_PLAN.md)."""
 from __future__ import annotations
 
+from pathlib import Path
+
 import numpy as np
 import pandas as pd
 
 RANDOM_SEED = 42
-DATA_FILE = "data/processed/du_lieu_kho_mat_phan_tich_2012.csv"
+
+# Dữ liệu KNHANES thật chỉ nằm trên máy nhóm (data/raw/ không commit, xem data/README.md).
+# Khi không có tệp thật, notebook chạy trên dữ liệu mô phỏng cùng cấu trúc (data/scripts/01_tao_du_lieu_mo_phong.py)
+# và ghi kết quả vào reports/mo_phong/ để không ghi đè kết quả thật trong reports/tables, reports/figures.
+ROOT = Path(__file__).resolve().parents[2]
+REAL_FILE = ROOT / "data" / "raw" / "du_lieu_kho_mat_phan_tich_2012.csv"
+SYNTHETIC_FILE = ROOT / "data" / "processed" / "du_lieu_mo_phong_2012.csv"
+MO_PHONG = not REAL_FILE.exists()
+DATA_FILE = SYNTHETIC_FILE if MO_PHONG else REAL_FILE
+MODEL_FILE = (ROOT / "reports" / "mo_phong" if MO_PHONG else ROOT / "data" / "raw") / "du_lieu_mo_hinh_2012.csv"
+
+
+def output_dirs() -> tuple[Path, Path]:
+    """Thư mục bảng và hình: kết quả thật vào reports/, kết quả mô phỏng vào reports/mo_phong/."""
+    base = ROOT / "reports" / "mo_phong" if MO_PHONG else ROOT / "reports"
+    tab, fig = base / "tables", base / "figures"
+    tab.mkdir(parents=True, exist_ok=True)
+    fig.mkdir(parents=True, exist_ok=True)
+    if MO_PHONG:
+        print("CHẠY TRÊN DỮ LIỆU MÔ PHỎNG (không có data/raw/du_lieu_kho_mat_phan_tich_2012.csv).",
+              "Kết quả ghi vào reports/mo_phong/, không dùng để kết luận.")
+    return tab, fig
 
 OUTCOMES = {
     "E_DES_dg": "Khô mắt - bác sĩ chẩn đoán",
@@ -65,5 +88,5 @@ def term_label(col: str) -> tuple[str, str]:
     return label, f"{levels[code]} (so với {levels[ref]})"
 
 
-def load_data(path: str = DATA_FILE) -> pd.DataFrame:
+def load_data(path: str | Path = DATA_FILE) -> pd.DataFrame:
     return pd.read_csv(path, encoding="utf-8-sig")

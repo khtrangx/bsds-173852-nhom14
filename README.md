@@ -1,7 +1,7 @@
 # Hồi quy logistic đánh giá yếu tố nguy cơ và khoảng trống chẩn đoán Hội chứng khô mắt (KNHANES 2012)
 
 Dự án học phần **Phương pháp Thống kê và Nền tảng Khoa học Dữ liệu Y sinh** · Đại học Bách khoa Hà Nội
-Nhóm: TV1, TV2
+Lớp 173852 · Nhóm 14 · Thành viên: TV1, TV2 (mã trong [`project.yml`](project.yml); họ tên và MSSV chỉ ghi trên bản in)
 
 > Phiên bản: v1.0.0 · Ngôn ngữ: Python 3.13 · Toàn bộ kết quả chạy lại được bằng `python run_all.py` (seed = 42).
 
@@ -61,7 +61,7 @@ flowchart LR
 
 | Bước | Tệp | Đầu ra chính |
 |---|---|---|
-| 1 | `notebooks/01_cleaning.ipynb` | `reports/tables/01_*.csv`, `data/processed/du_lieu_mo_hinh_2012.csv` |
+| 1 | `notebooks/01_cleaning.ipynb` | `reports/tables/01_*.csv`, `data/raw/du_lieu_mo_hinh_2012.csv` (không commit) |
 | 2 | `notebooks/02_eda.ipynb` | Bảng 1, tỷ lệ hiện mắc (`02_*.csv`), Hình 1–3 |
 | 3 | `notebooks/03_inference.ipynb` | Lực kiểm định, OR thô, aOR 3 mô hình, độ nhạy, MH4 (`03_*.csv`), Hình 4 |
 | 4 | `notebooks/04_model_evaluation.ipynb` | AUROC/AUPRC/Brier + KTC, hiệu chuẩn, bảng ngưỡng FN/FP (`04_*.csv`), Hình 5 |
@@ -74,23 +74,40 @@ Cấu trúc thư mục:
 
 ```
 docs/        8 biểu mẫu 01–08 + AI_USAGE_DECLARATION.md + hướng dẫn GitHub
-data/        raw/ (hướng dẫn tải .sav), processed/ (dữ liệu sạch), dictionary/ (từ điển dữ liệu)
+data/        raw/ (chỉ trên máy nhóm, không commit), processed/ (dữ liệu mô phỏng), scripts/ (sinh dữ liệu mô phỏng), dictionary/
 notebooks/   01_cleaning → 02_eda → 03_inference → 04_model_evaluation → 05_subgroup_fairness
 prompts/     nhật ký prompt AI kèm lý do sử dụng
 claims/      sổ đăng ký tuyên bố khoa học (mỗi kết luận → tệp bằng chứng + p/KTC)
-reports/     báo cáo tổng hợp, slide, case study, tables/, figures/
+reports/     final_report.md, progress/, slides/, poster/, case study, tables/, figures/
 releases/    ghi chú phát hành, CHANGELOG, script đóng gói
 src/khomat/  mã Python dùng chung cho notebook
 ```
 
 ## 4. Hướng dẫn cài đặt & thực thi (Setup Instructions)
 
-Yêu cầu: **Python 3.13** (đã kiểm tra 3.13.18), khoảng 2 phút chạy trên máy thường. Danh sách thư viện có ghim phiên bản: [`requirements.txt`](requirements.txt)
+**Dữ liệu.** Dữ liệu KNHANES cấp cá nhân không có trong repo (phải đăng ký với KDCA, xem [`data/README.md`](data/README.md)).
+- Người chấm/người ngoài nhóm: không cần làm gì thêm. Notebook tự chạy trên dữ liệu **mô phỏng** `data/processed/du_lieu_mo_phong_2012.csv`
+  và ghi kết quả vào `reports/mo_phong/` để chứng minh mã chạy được từ đầu. Các con số trong báo cáo lấy từ `reports/tables/` (chạy trên dữ liệu thật).
+- Thành viên nhóm: đặt `hn12_eye.sav` vào `data/raw/`, chạy `scripts/doc_du_lieu.py` → `scripts/lam_sach_du_lieu.py` → `scripts/chot_du_lieu_moi.py`
+  để tạo `data/raw/du_lieu_kho_mat_phan_tich_2012.csv`; khi đó notebook chạy trên dữ liệu thật và ghi vào `reports/tables/`, `reports/figures/`.
+
+Cách nhanh nhất (theo mẫu học phần):
+
+```bash
+python run.py setup     # tạo .venv và cài requirements.txt
+python run.py data      # sinh dữ liệu mô phỏng (data/scripts/)
+python run.py analysis  # chạy 5 notebook
+python run.py check M4  # kiểm tra theo mốc M4
+```
+
+Hoặc cài và chạy thủ công:
+
+Yêu cầu: **Python ≥ 3.12** (đã kiểm tra 3.13.18), khoảng 2 phút chạy trên máy thường. Danh sách thư viện có ghim phiên bản: [`requirements.txt`](requirements.txt)
 (hoặc [`environment.yml`](environment.yml) cho conda).
 
 ```bash
 git clone <URL repo của nhóm>
-cd kho-mat-knhanes-2012
+cd bsds-173852-nhom14
 
 # Cách 1: venv
 python3.13 -m venv .venv
@@ -112,15 +129,8 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/05_subgroup_fairne
 ```
 
 Các notebook tự kiểm tra (`assert`) rằng: tên cột khớp từ điển dữ liệu, không có mã lạ, thiết kế có 25 tầng / 192 cụm / df = 167,
-và tỷ lệ + OR tái lập khớp với bảng nhóm đã nộp (`reports/tables/ban_goc_nhom/`). Nếu một `assert` lỗi, pipeline dừng lại.
+và (khi chạy trên dữ liệu thật) tỷ lệ + OR tái lập khớp với bảng nhóm đã nộp (`reports/tables/ban_goc_nhom/`). Nếu một `assert` lỗi, pipeline dừng lại.
 GitHub Actions (`.github/workflows/reproduce.yml`) chạy lại toàn bộ pipeline ở mỗi Pull Request.
-
-### Kiểm tra theo mẫu học phần
-
-```bash
-python run.py setup     # tạo .venv và cài requirements.txt (Python ≥ 3.12)
-python run.py check     # kiểm tra theo mốc trong project.yml; thêm M1..M4 để chọn mốc
-```
 
 ## 5. Giới hạn của nghiên cứu (Limitations)
 

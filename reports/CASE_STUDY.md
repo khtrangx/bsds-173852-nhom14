@@ -1,6 +1,6 @@
 # Case study: "Một nửa người khô mắt chưa từng được chẩn đoán". Phân tích dữ liệu khảo sát quốc gia có trọng số
 
-Tài liệu học tập cho sinh viên khóa sau, biên tập từ dự án nhóm TV1 và TV2 (HUST, 2026). Thời lượng gợi ý: 2 buổi × 90 phút.
+Tài liệu học tập cho sinh viên khóa sau, biên tập từ dự án nhóm 14, lớp 173852 (HUST, 2026). Thời lượng gợi ý: 2 buổi × 90 phút.
 
 ## 1. Bối cảnh bài toán
 
@@ -12,12 +12,15 @@ nên không thể tính tỷ lệ bằng cách đếm thông thường.
 Mục tiêu học tập: (1) phân biệt tỷ lệ mẫu và tỷ lệ dân số; (2) dùng trọng số, tầng, cụm đúng cách; (3) xây và diễn giải hồi quy logistic đa biến;
 (4) nhận ra thiên lệch phát hiện và đảo ngược nhân quả; (5) đánh giá mô hình dự đoán theo hiệu chuẩn và công bằng, không chỉ AUROC.
 
-## 2. Bộ dữ liệu mẫu ẩn danh
+## 2. Dữ liệu cho người học
 
-`reports/case_study/du_lieu_mau_an_danh.csv`: 5.990 dòng × 24 cột, đã bỏ `ID`, `ID_fam`, `region`; mã cụm `psu` đổi thành số ngẫu nhiên; thứ tự dòng xáo trộn
-(tạo bởi `scripts/tao_du_lieu_case_study.py`). Ý nghĩa biến: `data/dictionary/DATA_DICTIONARY.md`. Thiết kế mẫu: `kstrata` (tầng), `psu` (cụm), `wt_itvex` (trọng số).
+Dữ liệu KNHANES cấp cá nhân phải đăng ký với KDCA nên không phát kèm case study. Người học có hai lựa chọn:
 
-> Dữ liệu dẫn xuất từ KNHANES (KDCA). Chỉ dùng cho học tập/nghiên cứu, không tìm cách tái định danh, trích dẫn nguồn KNHANES 2012.
+- Tự đăng ký và tải `hn12_eye.sav` theo [`data/README.md`](../data/README.md), rồi chạy pipeline của nhóm để có kết quả thật.
+- Dùng tệp **mô phỏng** `data/processed/du_lieu_mo_phong_2012.csv` (5.990 dòng × 27 cột, cùng tên biến và thiết kế mẫu 25 tầng / 192 cụm,
+  sinh bởi `data/scripts/01_tao_du_lieu_mo_phong.py`) để luyện mã. Con số sẽ khác bản thật; các câu hỏi dưới đây dẫn số thật từ `reports/tables/`.
+
+Ý nghĩa biến: `data/dictionary/DATA_DICTIONARY.md`. Thiết kế mẫu: `kstrata` (tầng), `psu` (cụm), `wt_itvex` (trọng số).
 
 ## 3. Câu hỏi thảo luận
 

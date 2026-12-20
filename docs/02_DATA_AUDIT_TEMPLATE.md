@@ -7,8 +7,9 @@ Mọi con số ở đây được sinh tự động bởi `notebooks/01_cleaning
 | Tệp | Định dạng | Dung lượng | N (dòng) | p (cột) | Vị trí | Ghi chú |
 |---|---|---|---|---|---|---|
 | `hn12_eye.sav` | SPSS nhị phân | `[NHÓM ĐIỀN]` | 7.444 | 190 | Không có trong repo | Dữ liệu gốc KDCA, không phân phối lại |
-| `du_lieu_kho_mat_phan_tich_2012.csv` | CSV UTF-8 BOM | 813 KB | 5.990 | 27 | `data/processed/` | Tệp phân tích chính (≥ 19 tuổi) |
-| `du_lieu_mo_hinh_2012.csv` | CSV UTF-8 BOM | ~850 KB | 5.990 | 30 | `data/processed/` | Thêm 3 cờ complete-case (notebook 01 sinh ra) |
+| `du_lieu_kho_mat_phan_tich_2012.csv` | CSV UTF-8 BOM | 813 KB | 5.990 | 27 | `data/raw/` (chỉ trên máy nhóm) | Tệp phân tích chính (≥ 19 tuổi) |
+| `du_lieu_mo_hinh_2012.csv` | CSV UTF-8 BOM | ~850 KB | 5.990 | 30 | `data/raw/` (chỉ trên máy nhóm) | Thêm 3 cờ complete-case (notebook 01 sinh ra) |
+| `du_lieu_mo_phong_2012.csv` | CSV UTF-8 BOM | ~800 KB | 5.990 | 27 | `data/processed/` (trên GitHub) | Dữ liệu **mô phỏng** cùng cấu trúc, sinh bởi `data/scripts/01_tao_du_lieu_mo_phong.py`, CC0; chỉ để chạy lại mã |
 | `codebook_bien_2012.csv` | CSV | 10 KB | 27 | 19 | `data/dictionary/` | Từ điển biến kèm thống kê mô tả |
 | `codebook_gia_tri_2012.csv` | CSV | 7 KB | 102 | 7 | `data/dictionary/` | Tần số từng mã giá trị |
 | `codebook_2012.xlsx` | Excel | 18 KB | 3 sheet | — | `data/dictionary/` | Bản Excel của codebook |
@@ -24,7 +25,7 @@ Mọi con số ở đây được sinh tự động bởi `notebooks/01_cleaning
 | Cách truy cập | Tải miễn phí từ cổng KNHANES của KDCA sau khi đăng ký tài khoản và đồng ý điều khoản sử dụng (xem `data/README.md`) |
 | Giấy phép | Dữ liệu sử dụng công cộng (public-use), không phải CC-BY: chỉ dùng cho nghiên cứu/thống kê, cấm tái định danh, không phân phối lại tệp gốc, phải trích dẫn KNHANES/KDCA |
 | Ẩn danh hóa | Đã loại tên, số định danh, địa chỉ. Còn lại: `ID` (10 ký tự), `ID_fam`, mã PSU, tỉnh/thành (16), tuổi (trần 80) |
-| Mã nguồn tiền xử lý | `doc_du_lieu.py`, `sua_font_csv.py`, `lam_sach_du_lieu.py`, `chot_du_lieu_moi.py`, `tao_codebook.py` (của nhóm, mô tả trong báo cáo mục III). `[NHÓM: thêm 5 tệp .py này vào thư mục data/scripts/ nếu còn giữ]`. Notebook 01 có hàm `tai_tao_tu_sav()` tái hiện các bước này |
+| Mã nguồn tiền xử lý | `doc_du_lieu.py`, `sua_font_csv.py`, `lam_sach_du_lieu.py`, `chot_du_lieu_moi.py`, `tao_codebook.py` (của nhóm, mô tả trong báo cáo mục III). Các tệp này nằm trong `scripts/` và ghi kết quả vào `data/raw/` (không commit). Notebook 01 có hàm `tai_tao_tu_sav()` tái hiện các bước này |
 
 ## 3. Đánh giá FAIR
 
