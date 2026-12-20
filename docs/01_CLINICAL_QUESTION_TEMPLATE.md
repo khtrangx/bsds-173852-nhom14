@@ -4,7 +4,7 @@
 |---|---|
 | Đề tài | Ứng dụng hồi quy logistic đánh giá yếu tố nguy cơ và khoảng trống chẩn đoán Hội chứng khô mắt |
 | Dữ liệu | KNHANES V-3 (2012), phân hệ khám mắt, người ≥ 19 tuổi |
-| Người thực hiện | Lê Quốc Khánh, Đào Khánh Trang |
+| Người thực hiện | TV1, TV2 (mã thành viên trong `project.yml`) |
 | Ngày khóa câu hỏi |13/12/2026|
 
 ## 1. Bối cảnh (Background)

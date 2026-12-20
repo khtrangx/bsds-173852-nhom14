@@ -3,8 +3,8 @@ import numpy as np
 import pandas as pd
 
 GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # thư mục gốc repo
-FILE_VAO = os.path.join(GOC, "data", "processed", "du_lieu_kho_mat_sach_2012.csv")
-FILE_RA = os.path.join(GOC, "data", "processed", "du_lieu_kho_mat_phan_tich_2012.csv")
+FILE_VAO = os.path.join(GOC, "data", "raw", "du_lieu_kho_mat_sach_2012.csv")
+FILE_RA = os.path.join(GOC, "data", "raw", "du_lieu_kho_mat_phan_tich_2012.csv")
 
 df = pd.read_csv(FILE_VAO, encoding="utf-8-sig")
 print(f"Đã đọc: {df.shape[0]} dòng, {df.shape[1]} cột")

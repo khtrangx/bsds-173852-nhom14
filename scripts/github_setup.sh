@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Tạo nhãn, milestone và các Issue mẫu cho repo bằng GitHub CLI (gh).
 # Dùng:  gh auth login   (một lần)
-#        bash scripts/github_setup.sh <owner>/<repo> <github_user_Khanh> <github_user_Trang>
+#        bash scripts/github_setup.sh <owner>/<repo> <github_user_TV1> <github_user_TV2>
 set -euo pipefail
 REPO="$1"; KHANH="${2:-}"; TRANG="${3:-}"
 

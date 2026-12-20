@@ -1,11 +1,16 @@
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+.pytest_cache/
 .venv/
 venv/
 .env
+*.key
+*.pem
 .DS_Store
-# Dữ liệu gốc KDCA: không phân phối lại
-data/raw/*.sav
-data/raw/*.sas7bdat
+export/
+# Dữ liệu KNHANES (tệp gốc KDCA và mọi tệp cấp cá nhân dẫn xuất): chỉ để trên máy, không đưa lên GitHub
+data/raw/*
 !data/raw/.gitkeep
+# Kết quả khi chạy trên dữ liệu mô phỏng
+reports/mo_phong/

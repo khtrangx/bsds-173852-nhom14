@@ -1,17 +1,9 @@
-# Khai báo tệp dữ liệu trong data/processed/. Tệp gốc hn12_eye.sav không nằm trong repo (xem data/README.md).
+# Khai báo tệp dữ liệu trong data/processed/ (chỉ tệp được phép chia sẻ).
+# Dữ liệu KNHANES 2012 thật (hn12_eye.sav và các tệp cấp cá nhân dẫn xuất) chỉ để ở data/raw/ trên máy nhóm,
+# không đưa lên GitHub vì phải đăng ký và đồng ý điều khoản sử dụng của KDCA (xem data/README.md).
 datasets:
-  - file: data/processed/du_lieu_kho_mat_sach_2012.csv
-    source: "KNHANES V-3 (2012), tệp hn12_eye của KDCA; nhóm làm sạch bằng scripts/lam_sach_du_lieu.py"
-    license: "Điều khoản sử dụng dữ liệu KNHANES của KDCA: chỉ dùng cho nghiên cứu, không phân phối lại"
-    redistributable: false
-    synthetic: false
-  - file: data/processed/du_lieu_kho_mat_phan_tich_2012.csv
-    source: "Dẫn xuất từ du_lieu_kho_mat_sach_2012.csv bằng scripts/chot_du_lieu_moi.py (người ≥ 19 tuổi)"
-    license: "Điều khoản sử dụng dữ liệu KNHANES của KDCA: chỉ dùng cho nghiên cứu, không phân phối lại"
-    redistributable: false
-    synthetic: false
-  - file: data/processed/du_lieu_mo_hinh_2012.csv
-    source: "Dẫn xuất từ du_lieu_kho_mat_phan_tich_2012.csv bằng notebooks/01_cleaning.ipynb (thêm cờ complete-case)"
-    license: "Điều khoản sử dụng dữ liệu KNHANES của KDCA: chỉ dùng cho nghiên cứu, không phân phối lại"
-    redistributable: false
-    synthetic: false
+  - file: data/processed/du_lieu_mo_phong_2012.csv
+    source: "Tổng hợp bằng data/scripts/01_tao_du_lieu_mo_phong.py (seed 42) từ tham số tổng hợp, không đọc dữ liệu thật; cùng cấu trúc tệp phân tích KNHANES 2012"
+    license: "CC0 1.0"
+    redistributable: true
+    synthetic: true

@@ -10,7 +10,7 @@ except ImportError:          # không có scipy vẫn chạy, dùng xấp xỉ c
 
 GOC = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # thư mục gốc repo
 THU_MUC = os.path.join(GOC, "reports", "tables", "ban_goc_nhom")  # nơi lưu kết quả
-FILE_VAO = os.path.join(GOC, "data", "processed", "du_lieu_kho_mat_phan_tich_2012.csv")
+FILE_VAO = os.path.join(GOC, "data", "raw", "du_lieu_kho_mat_phan_tich_2012.csv")
 
 # =====================================================================
 # CẤU HÌNH - bạn có thể sửa phần này

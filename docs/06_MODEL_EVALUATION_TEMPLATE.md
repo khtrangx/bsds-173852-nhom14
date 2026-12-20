@@ -2,6 +2,9 @@
 
 Nguồn: `notebooks/04_model_evaluation.ipynb`, bảng `reports/tables/04_*.csv`, hình `reports/figures/fig5_roc_hieu_chuan.png`.
 
+> Đối chiếu với mẫu học phần: **Hiệu năng / Chỉ số phù hợp** → mục 1; **Bất định** → mục 1–2 (KTC 95% bootstrap theo cụm);
+> **Chẩn đoán giả định** → mục 1b; **Hiệu chuẩn** → mục 2; **Hệ quả của sai lầm** và **Giới hạn** → mục 3.
+
 ## 0. Bối cảnh
 
 Mục tiêu chính là **giải thích** (ước lượng aOR), nên tiêu chí chính của mô hình là ước lượng không chệch và KTC đúng (docs/05).
@@ -27,6 +30,22 @@ và độ nhạy/độ đặc hiệu/PPV/NPV tại ngưỡng cụ thể (ý ngh�
 | NPV | 0,871 (0,852–0,890) | | 0,940 (0,930–0,951) | |
 
 Mức tham chiếu: AUROC 0,5 = ngẫu nhiên; Brier của mô hình "chỉ dùng tỷ lệ nền" cho MH3 = 0,211 × 0,789 ≈ 0,167 (mô hình chỉ cải thiện nhẹ).
+
+## 1b. Chẩn đoán giả định của hồi quy logistic
+
+Nguồn: `notebooks/03_inference.ipynb` mục kiểm tra giả định, bảng `reports/tables/03_kiem_tra_gia_dinh.csv`, `03_vif.csv`, `03_do_nhay.csv`.
+
+| Giả định / kiểm tra | Kết quả | Kết luận |
+|---|---|---|
+| Đủ số ca trên mỗi tham số (EPV) | MH1: 720 ca / 16 tham số → EPV 45,0; MH2: 71,9; MH3: 79,4 | Vượt xa ngưỡng 10–20, ít nguy cơ quá khớp |
+| Tách biệt hoàn toàn (separation) | Ô nhỏ nhất (mức biến × kết cục) = 51 (MH1), 106 (MH2), 113 (MH3) | Không có ô rỗng, không có tách biệt |
+| Đa cộng tuyến | VIF lớn nhất 3,04 (nhóm tuổi 70+), 3,02 (đại học trở lên) | Dưới 5, chấp nhận được |
+| Dạng hàm của tuổi | S3: tuổi liên tục + bậc hai thay cho nhóm tuổi | Quan hệ không đơn điệu → giữ tuổi dạng nhóm như SAP |
+| Ảnh hưởng của trọng số cực trị | S4: cắt trọng số tại P99 | aOR chính gần như không đổi |
+| Bỏ qua thiết kế mẫu | S1: logistic không trọng số; DEFF của hệ số MH3 từ 1,1 đến 2,3 | Bỏ qua thiết kế làm KTC hẹp giả tạo → dùng phương sai Taylor, df = 167 |
+| Dữ liệu thiếu | Complete-case (mất ~11%); thiếu kết cục liên quan tuổi (`01_co_che_thieu_ket_cuc.csv`) | Giả định MAR theo tuổi/giới; nêu trong giới hạn |
+
+Mô hình đánh giá trên **chính dữ liệu đã khớp** (biểu kiến), nên nhóm báo cáo thêm chỉ số đã hiệu chỉnh lạc quan bằng bootstrap ở mục 2.
 
 ## 2. Độ bất định & Hiệu chuẩn (Uncertainty & Calibration)
 

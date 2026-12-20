@@ -33,7 +33,7 @@ Cách nhanh (GitHub CLI):
 
 ```bash
 gh auth login
-bash scripts/github_setup.sh <owner>/kho-mat-knhanes-2012 <user_Khanh> <user_Trang>
+bash scripts/github_setup.sh <owner>/kho-mat-knhanes-2012 <user_TV1> <user_TV2>
 ```
 
 Script tạo 6 nhãn, 5 milestone (M1–M5 theo các mốc nộp biểu mẫu) và 12 Issue đã gán người. Sửa người phụ trách trong script cho đúng phân công thật.
